@@ -1,0 +1,179 @@
+:rerun-if-changed=../../_cffi_src/
+        cargo:rerun-if-changed=../../cryptography/__about__.py
+        cargo:rustc-cfg=python_implementation="GraalVM"
+        cargo:rerun-if-env-changed=PYO3_CROSS_LIB_DIR
+        cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+        CC_FORCE_DISABLE = None
+        cargo:rerun-if-env-changed=CC_x86_64-unknown-linux-gnu
+        CC_x86_64-unknown-linux-gnu = None
+        cargo:rerun-if-env-changed=CC_x86_64_unknown_linux_gnu
+        CC_x86_64_unknown_linux_gnu = None
+        cargo:rerun-if-env-changed=HOST_CC
+        HOST_CC = None
+        cargo:rerun-if-env-changed=CC
+        CC = None
+        cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+        cargo:rerun-if-env-changed=CPATH
+        cargo:rerun-if-env-changed=C_INCLUDE_PATH
+        cargo:rerun-if-env-changed=CPLUS_INCLUDE_PATH
+        cargo:rerun-if-env-changed=OBJC_INCLUDE_PATH
+        cargo:rerun-if-env-changed=OBJCPLUS_INCLUDE_PATH
+        cargo:rerun-if-env-changed=COMPILER_PATH
+        cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
+        cargo:rerun-if-env-changed=GCC_EXEC_PREFIX
+        cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+        CRATE_CC_NO_DEFAULTS = None
+        cargo:rerun-if-env-changed=CPPFLAGS
+        CPPFLAGS = None
+        cargo:rerun-if-env-changed=HOST_CPPFLAGS
+        HOST_CPPFLAGS = None
+        cargo:rerun-if-env-changed=CPPFLAGS_x86_64_unknown_linux_gnu
+        CPPFLAGS_x86_64_unknown_linux_gnu = None
+        cargo:rerun-if-env-changed=CPPFLAGS_x86_64-unknown-linux-gnu
+        CPPFLAGS_x86_64-unknown-linux-gnu = None
+        cargo:rerun-if-env-changed=CFLAGS
+        CFLAGS = None
+        cargo:rerun-if-env-changed=HOST_CFLAGS
+        HOST_CFLAGS = None
+        cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
+        CFLAGS_x86_64_unknown_linux_gnu = None
+        cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
+        CFLAGS_x86_64-unknown-linux-gnu = None
+        CRATE_CC_NO_DEFAULTS = None
+        CPPFLAGS = None
+        HOST_CPPFLAGS = None
+        CPPFLAGS_x86_64_unknown_linux_gnu = None
+        CPPFLAGS_x86_64-unknown-linux-gnu = None
+        CFLAGS = None
+        HOST_CFLAGS = None
+        CFLAGS_x86_64_unknown_linux_gnu = None
+        CFLAGS_x86_64-unknown-linux-gnu = None
+        CRATE_CC_NO_DEFAULTS = None
+        CPPFLAGS = None
+        HOST_CPPFLAGS = None
+        CPPFLAGS_x86_64_unknown_linux_gnu = None
+        CPPFLAGS_x86_64-unknown-linux-gnu = None
+        CFLAGS = None
+        HOST_CFLAGS = None
+        CFLAGS_x86_64_unknown_linux_gnu = None
+        CFLAGS_x86_64-unknown-linux-gnu = None
+        CRATE_CC_NO_DEFAULTS = None
+        CPPFLAGS = None
+        HOST_CPPFLAGS = None
+        CPPFLAGS_x86_64_unknown_linux_gnu = None
+        CPPFLAGS_x86_64-unknown-linux-gnu = None
+        CFLAGS = None
+        HOST_CFLAGS = None
+        CFLAGS_x86_64_unknown_linux_gnu = None
+        CFLAGS_x86_64-unknown-linux-gnu = None
+        CRATE_CC_NO_DEFAULTS = None
+        CPPFLAGS = None
+        HOST_CPPFLAGS = None
+        CPPFLAGS_x86_64_unknown_linux_gnu = None
+        CPPFLAGS_x86_64-unknown-linux-gnu = None
+        CFLAGS = None
+        HOST_CFLAGS = None
+        CFLAGS_x86_64_unknown_linux_gnu = None
+        CFLAGS_x86_64-unknown-linux-gnu = None
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_convert_array_argument':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:520:5: error: implicit declaration of function 'memset' [-Wimplicit-function-declaration]
+        cargo:warning=  520 |     memset((void *)p, 0, (size_t)datasize);
+        cargo:warning=      |     ^~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:62:1: note: include '<string.h>' or provide a declaration of 'memset'
+        cargo:warning=   61 | #include <stddef.h>
+        cargo:warning=  +++ |+#include <string.h>
+        cargo:warning=   62 |
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:520:5: warning: incompatible implicit declaration of built-in function 'memset' [-Wbuiltin-declaration-mismatch]
+        cargo:warning=  520 |     memset((void *)p, 0, (size_t)datasize);
+        cargo:warning=      |     ^~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:520:5: note: include '<string.h>' or provide a declaration of 'memset'
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_NAME_ENTRY_get_data':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15540:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15540 |   return X509_NAME_ENTRY_get_data(x0);
+        cargo:warning=      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_NAME_ENTRY_get_data':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15563:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15563 |   { result = X509_NAME_ENTRY_get_data(x0); }
+        cargo:warning=      |            ^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_NAME_ENTRY_get_object':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15578:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15578 |   return X509_NAME_ENTRY_get_object(x0);
+        cargo:warning=      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_NAME_ENTRY_get_object':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15601:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15601 |   { result = X509_NAME_ENTRY_get_object(x0); }
+        cargo:warning=      |            ^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_NAME_get_entry':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15912:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15912 |   return X509_NAME_get_entry(x0, x1);
+        cargo:warning=      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_NAME_get_entry':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:15945:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=15945 |   { result = X509_NAME_get_entry(x0, x1); }
+        cargo:warning=      |            ^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_get_issuer_name':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17586:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17586 |   return X509_get_issuer_name(x0);
+        cargo:warning=      |          ^~~~~~~~~~~~~~~~~~~~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_get_issuer_name':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17609:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17609 |   { result = X509_get_issuer_name(x0); }
+        cargo:warning=      |            ^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_get_subject_name':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17700:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17700 |   return X509_get_subject_name(x0);
+        cargo:warning=      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_get_subject_name':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17723:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17723 |   { result = X509_get_subject_name(x0); }
+        cargo:warning=      |            ^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_getm_notAfter':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17776:29: warning: passing argument 1 of 'X509_getm_notAfter' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17776 |   return X509_getm_notAfter(x0);
+        cargo:warning=      |                             ^~
+        cargo:warning=In file included from /usr/include/openssl/pem.h:23,
+        cargo:warning=                 from ~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:671:
+        cargo:warning=/usr/include/openssl/x509.h:1171:37: note: expected 'X509 *' {aka 'struct x509_st *'} but argument is of type 'const X509 *' {aka 'const struct x509_st *'}
+        cargo:warning= 1171 | ASN1_TIME *X509_getm_notAfter(X509 *x);
+        cargo:warning=      |                               ~~~~~~^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_getm_notAfter':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17799:33: warning: passing argument 1 of 'X509_getm_notAfter' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17799 |   { result = X509_getm_notAfter(x0); }
+        cargo:warning=      |                                 ^~
+        cargo:warning=/usr/include/openssl/x509.h:1171:37: note: expected 'X509 *' {aka 'struct x509_st *'} but argument is of type 'const X509 *' {aka 'const struct x509_st *'}
+        cargo:warning= 1171 | ASN1_TIME *X509_getm_notAfter(X509 *x);
+        cargo:warning=      |                               ~~~~~~^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_d_X509_getm_notBefore':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17814:30: warning: passing argument 1 of 'X509_getm_notBefore' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17814 |   return X509_getm_notBefore(x0);
+        cargo:warning=      |                              ^~
+        cargo:warning=/usr/include/openssl/x509.h:1168:38: note: expected 'X509 *' {aka 'struct x509_st *'} but argument is of type 'const X509 *' {aka 'const struct x509_st *'}
+        cargo:warning= 1168 | ASN1_TIME *X509_getm_notBefore(X509 *x);
+        cargo:warning=      |                                ~~~~~~^
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c: In function '_cffi_f_X509_getm_notBefore':
+        cargo:warning=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c:17837:34: warning: passing argument 1 of 'X509_getm_notBefore' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+        cargo:warning=17837 |   { result = X509_getm_notBefore(x0); }
+        cargo:warning=      |                                  ^~
+        cargo:warning=/usr/include/openssl/x509.h:1168:38: note: expected 'X509 *' {aka 'struct x509_st *'} but argument is of type 'const X509 *' {aka 'const struct x509_st *'}
+        cargo:warning= 1168 | ASN1_TIME *X509_getm_notBefore(X509 *x);
+        cargo:warning=      |                                ~~~~~~^
+      
+        --- stderr
+      
+      
+        error occurred in cc-rs: command did not execute successfully (status code exit status: 1): "cc" "-O3" "-ffunction-sections" "-fdata-sections" "-fPIC" "-m64" "-march=x86-64" "-I" "/usr/include" "-I" "~/python-interpreter-experiment/pybench-dl-serve/.envs/graalpy/include" "-I" "~/python-interpreter-experiment/pybench-dl-serve/.envs/base/graalpy/include/python3.13" "-Wall" "-Wextra" "-Wconversion" "-Wno-error=sign-conversion" "-Wno-unused-parameter" "-fmacro-prefix-map=~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out=." "-DPy_LIMITED_API=0x030d00f0" "-o" "~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/574d5a55758aae73-_openssl.o" "-c" "~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/target/release/build/cryptography-cffi-c77b5333d9c6efb5/out/_openssl.c"
+      
+      
+      warning: build failed, waiting for other jobs to finish...
+      💥 maturin failed
+        Caused by: Failed to build a native library through cargo
+        Caused by: Cargo build finished with "exit status: 101": `env -u CARGO -u MATURIN_PEP517_METADATA_DIR -u MATURIN_PEP517_RESULT_FILE PYO3_BUILD_EXTENSION_MODULE="1" PYO3_ENVIRONMENT_SIGNATURE="graalpy-3.13-64bit" PYO3_PYTHON="~/python-interpreter-experiment/pybench-dl-serve/.envs/graalpy/bin/python" PYTHON_SYS_EXECUTABLE="~/python-interpreter-experiment/pybench-dl-serve/.envs/graalpy/bin/python" "cargo" "rustc" "--profile" "release" "--message-format" "json-render-diagnostics" "--locked" "--manifest-path" "~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/src/rust/Cargo.toml" "--lib"`
+      Error: command ['~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-build-env-ks8w1nqh/overlay/bin/maturin', 'pep517', 'build-wheel', '-i', '~/python-interpreter-experiment/pybench-dl-serve/.envs/graalpy/bin/python', '--out', '~/.cache/pip-graalpy/wheels/0a/d6/06/391e6afdfa1ae2f80b26c72523869b2e2d41fa10886ee5128a/tmpfcf80kez', '--compatibility', 'off'] returned non-zero exit status 1
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for cryptography
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> cryptography

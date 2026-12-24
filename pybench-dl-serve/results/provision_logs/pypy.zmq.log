@@ -1,0 +1,13 @@
+Collecting pyzmq
+  Using cached pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Requirement already satisfied: cffi in ./.envs/base/pypy/lib/pypy3.12 (from pyzmq) (2.1.0)
+Collecting pycparser (from cffi->pyzmq)
+  Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Using cached pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (855 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: pycparser, pyzmq
+Successfully installed pycparser-3.12 pyzmq-27.3.0
+
+
+--- import probe ---
+VERSION 27.3.0 GIL_AFTER_IMPORT None

@@ -1,0 +1,29 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting msgpack
+  Downloading msgpack-1.2.4.tar.gz (197 kB)
+  Looking for GraalPy patches for msgpack
+auto-patching C API usages in /tmp/pip-install-lsoa3fwu/msgpack_3d1a97e41f304864a73abb37ad70a7c2/msgpack/_cmsgpack.c
+  Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/crates/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+  No post-release patch repository published yet
+  Patching package msgpack using msgpack.patch
+patching file setup.py
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: msgpack
+  Building wheel for msgpack (pyproject.toml): started
+  Building wheel for msgpack (pyproject.toml): finished with status 'done'
+  Created wheel for msgpack: filename=msgpack-1.2.4-py3-none-any.whl size=15743 sha256=9c5a1da41f505c94b01ea99944162f4aa9c93384d03940b2e4b1b32e593c7605
+  Stored in directory: ~/.cache/pip-graalpy/wheels/27/f5/8a/5f26270793ec31fddeb849989c5f214d3c1214901e2a2bbe38
+Successfully built msgpack
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+
+
+--- import probe ---
+VERSION 1.2.4 GIL_AFTER_IMPORT True

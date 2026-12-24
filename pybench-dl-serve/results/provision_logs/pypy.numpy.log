@@ -1,0 +1,161 @@
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        578 |                 arr, arg + left, (int32_t)(right + 1 - left));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:739:37:   required from ‘void xss_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = int; full_vector = avx2_vector; half_vector = avx2_half_vector; arrsize_t = long unsigned int]’
+        739 |         argselect_<vectype, argtype>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        740 |                 arr, arg, pos, 0, arrsize - 1, 2 * (arrsize_t)log2(arrsize));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:773:52:   required from ‘void avx2_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = int; arrsize_t = long unsigned int]’
+        773 |     xss_argselect<T, avx2_vector, avx2_half_vector>(
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        774 |             arr, arg, k, arrsize, hasnan, descending, nans_last);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/x86simdsort-static-incl.h:274:1:   required from ‘void x86simdsortStatic::argselect(const T*, size_t*, size_t, size_t, bool, bool, bool) [with T = int; size_t = long unsigned int]’
+        156 |         ISA##_argselect(arr, arg, k, size, hasnan, descending, nans_last); \
+            |                        ^
+      ../numpy/_core/src/npysort/x86_simd_argsort.dispatch.cpp:21:5:   required from here
+         10 |     x86simdsortStatic::argselect(arr, reinterpret_cast<size_t*>(arg), kth, num, true); \
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:275:31: warning: variable ‘j’ set but not used [-Wunused-but-set-variable=]
+        275 |     for (int i = numVecs / 2, j = 0; i < numVecs; i++, j++) {
+            |                               ^
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp: In instantiation of ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_half_vector<float>; indexType = avx2_vector<long unsigned int>; int numVecs = 1; typename keyType::type_t = float; arrsize_t = long unsigned int]’:
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   recursively required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_half_vector<float>; indexType = avx2_vector<long unsigned int>; int numVecs = 32; typename keyType::type_t = float; arrsize_t = long unsigned int]’
+        219 |             argsort_n_vec<keyType, indexType, numVecs / 2>(keys, indices, N);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_half_vector<float>; indexType = avx2_vector<long unsigned int>; int numVecs = 64; typename keyType::type_t = float; arrsize_t = long unsigned int]’
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:368:47:   required from ‘void argsort_n(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_half_vector<float>; indexType = avx2_vector<long unsigned int>; int maxN = 256; typename keyType::type_t = float; arrsize_t = long unsigned int]’
+        368 |     argsort_n_vec<keyType, indexType, numVecs>(keys, indices, N);
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:577:39:   required from ‘void argselect_(const type_t*, arrsize_t*, arrsize_t, arrsize_t, arrsize_t, arrsize_t) [with vtype = avx2_half_vector<float>; argtype = avx2_vector<long unsigned int>; type_t = float; arrsize_t = long unsigned int]’
+        577 |         argsort_n<vtype, argtype, 256>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        578 |                 arr, arg + left, (int32_t)(right + 1 - left));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:739:37:   required from ‘void xss_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = float; full_vector = avx2_vector; half_vector = avx2_half_vector; arrsize_t = long unsigned int]’
+        739 |         argselect_<vectype, argtype>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        740 |                 arr, arg, pos, 0, arrsize - 1, 2 * (arrsize_t)log2(arrsize));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:773:52:   required from ‘void avx2_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = float; arrsize_t = long unsigned int]’
+        773 |     xss_argselect<T, avx2_vector, avx2_half_vector>(
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        774 |             arr, arg, k, arrsize, hasnan, descending, nans_last);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/x86simdsort-static-incl.h:274:1:   required from ‘void x86simdsortStatic::argselect(const T*, size_t*, size_t, size_t, bool, bool, bool) [with T = float; size_t = long unsigned int]’
+        156 |         ISA##_argselect(arr, arg, k, size, hasnan, descending, nans_last); \
+            |                        ^
+      ../numpy/_core/src/npysort/x86_simd_argsort.dispatch.cpp:22:5:   required from here
+         10 |     x86simdsortStatic::argselect(arr, reinterpret_cast<size_t*>(arg), kth, num, true); \
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:275:31: warning: variable ‘j’ set but not used [-Wunused-but-set-variable=]
+        275 |     for (int i = numVecs / 2, j = 0; i < numVecs; i++, j++) {
+            |                               ^
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp: In instantiation of ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long unsigned int>; indexType = avx2_vector<long unsigned int>; int numVecs = 1; typename keyType::type_t = long unsigned int; arrsize_t = long unsigned int]’:
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   recursively required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long unsigned int>; indexType = avx2_vector<long unsigned int>; int numVecs = 32; typename keyType::type_t = long unsigned int; arrsize_t = long unsigned int]’
+        219 |             argsort_n_vec<keyType, indexType, numVecs / 2>(keys, indices, N);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long unsigned int>; indexType = avx2_vector<long unsigned int>; int numVecs = 64; typename keyType::type_t = long unsigned int; arrsize_t = long unsigned int]’
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:368:47:   required from ‘void argsort_n(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long unsigned int>; indexType = avx2_vector<long unsigned int>; int maxN = 256; typename keyType::type_t = long unsigned int; arrsize_t = long unsigned int]’
+        368 |     argsort_n_vec<keyType, indexType, numVecs>(keys, indices, N);
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:577:39:   required from ‘void argselect_(const type_t*, arrsize_t*, arrsize_t, arrsize_t, arrsize_t, arrsize_t) [with vtype = avx2_vector<long unsigned int>; argtype = avx2_vector<long unsigned int>; type_t = long unsigned int; arrsize_t = long unsigned int]’
+        577 |         argsort_n<vtype, argtype, 256>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        578 |                 arr, arg + left, (int32_t)(right + 1 - left));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:739:37:   required from ‘void xss_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = long unsigned int; full_vector = avx2_vector; half_vector = avx2_half_vector; arrsize_t = long unsigned int]’
+        739 |         argselect_<vectype, argtype>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        740 |                 arr, arg, pos, 0, arrsize - 1, 2 * (arrsize_t)log2(arrsize));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:773:52:   required from ‘void avx2_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = long unsigned int; arrsize_t = long unsigned int]’
+        773 |     xss_argselect<T, avx2_vector, avx2_half_vector>(
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        774 |             arr, arg, k, arrsize, hasnan, descending, nans_last);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/x86simdsort-static-incl.h:274:1:   required from ‘void x86simdsortStatic::argselect(const T*, size_t*, size_t, size_t, bool, bool, bool) [with T = long unsigned int; size_t = long unsigned int]’
+        156 |         ISA##_argselect(arr, arg, k, size, hasnan, descending, nans_last); \
+            |                        ^
+      ../numpy/_core/src/npysort/x86_simd_argsort.dispatch.cpp:23:5:   required from here
+         10 |     x86simdsortStatic::argselect(arr, reinterpret_cast<size_t*>(arg), kth, num, true); \
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:275:31: warning: variable ‘j’ set but not used [-Wunused-but-set-variable=]
+        275 |     for (int i = numVecs / 2, j = 0; i < numVecs; i++, j++) {
+            |                               ^
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp: In instantiation of ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long int>; indexType = avx2_vector<long unsigned int>; int numVecs = 1; typename keyType::type_t = long int; arrsize_t = long unsigned int]’:
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   recursively required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long int>; indexType = avx2_vector<long unsigned int>; int numVecs = 32; typename keyType::type_t = long int; arrsize_t = long unsigned int]’
+        219 |             argsort_n_vec<keyType, indexType, numVecs / 2>(keys, indices, N);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long int>; indexType = avx2_vector<long unsigned int>; int numVecs = 64; typename keyType::type_t = long int; arrsize_t = long unsigned int]’
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:368:47:   required from ‘void argsort_n(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<long int>; indexType = avx2_vector<long unsigned int>; int maxN = 256; typename keyType::type_t = long int; arrsize_t = long unsigned int]’
+        368 |     argsort_n_vec<keyType, indexType, numVecs>(keys, indices, N);
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:577:39:   required from ‘void argselect_(const type_t*, arrsize_t*, arrsize_t, arrsize_t, arrsize_t, arrsize_t) [with vtype = avx2_vector<long int>; argtype = avx2_vector<long unsigned int>; type_t = long int; arrsize_t = long unsigned int]’
+        577 |         argsort_n<vtype, argtype, 256>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        578 |                 arr, arg + left, (int32_t)(right + 1 - left));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:739:37:   required from ‘void xss_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = long int; full_vector = avx2_vector; half_vector = avx2_half_vector; arrsize_t = long unsigned int]’
+        739 |         argselect_<vectype, argtype>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        740 |                 arr, arg, pos, 0, arrsize - 1, 2 * (arrsize_t)log2(arrsize));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:773:52:   required from ‘void avx2_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = long int; arrsize_t = long unsigned int]’
+        773 |     xss_argselect<T, avx2_vector, avx2_half_vector>(
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        774 |             arr, arg, k, arrsize, hasnan, descending, nans_last);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/x86simdsort-static-incl.h:274:1:   required from ‘void x86simdsortStatic::argselect(const T*, size_t*, size_t, size_t, bool, bool, bool) [with T = long int; size_t = long unsigned int]’
+        156 |         ISA##_argselect(arr, arg, k, size, hasnan, descending, nans_last); \
+            |                        ^
+      ../numpy/_core/src/npysort/x86_simd_argsort.dispatch.cpp:24:5:   required from here
+         10 |     x86simdsortStatic::argselect(arr, reinterpret_cast<size_t*>(arg), kth, num, true); \
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:275:31: warning: variable ‘j’ set but not used [-Wunused-but-set-variable=]
+        275 |     for (int i = numVecs / 2, j = 0; i < numVecs; i++, j++) {
+            |                               ^
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp: In instantiation of ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<double>; indexType = avx2_vector<long unsigned int>; int numVecs = 1; typename keyType::type_t = double; arrsize_t = long unsigned int]’:
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   recursively required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<double>; indexType = avx2_vector<long unsigned int>; int numVecs = 32; typename keyType::type_t = double; arrsize_t = long unsigned int]’
+        219 |             argsort_n_vec<keyType, indexType, numVecs / 2>(keys, indices, N);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:219:59:   required from ‘void argsort_n_vec(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<double>; indexType = avx2_vector<long unsigned int>; int numVecs = 64; typename keyType::type_t = double; arrsize_t = long unsigned int]’
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:368:47:   required from ‘void argsort_n(const typename keyType::type_t*, arrsize_t*, int) [with keyType = avx2_vector<double>; indexType = avx2_vector<long unsigned int>; int maxN = 256; typename keyType::type_t = double; arrsize_t = long unsigned int]’
+        368 |     argsort_n_vec<keyType, indexType, numVecs>(keys, indices, N);
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:577:39:   required from ‘void argselect_(const type_t*, arrsize_t*, arrsize_t, arrsize_t, arrsize_t, arrsize_t) [with vtype = avx2_vector<double>; argtype = avx2_vector<long unsigned int>; type_t = double; arrsize_t = long unsigned int]’
+        577 |         argsort_n<vtype, argtype, 256>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        578 |                 arr, arg + left, (int32_t)(right + 1 - left));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:739:37:   required from ‘void xss_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = double; full_vector = avx2_vector; half_vector = avx2_half_vector; arrsize_t = long unsigned int]’
+        739 |         argselect_<vectype, argtype>(
+            |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        740 |                 arr, arg, pos, 0, arrsize - 1, 2 * (arrsize_t)log2(arrsize));
+            |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-common-argsort.h:773:52:   required from ‘void avx2_argselect(const T*, arrsize_t*, arrsize_t, arrsize_t, bool, bool, bool) [with T = double; arrsize_t = long unsigned int]’
+        773 |     xss_argselect<T, avx2_vector, avx2_half_vector>(
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        774 |             arr, arg, k, arrsize, hasnan, descending, nans_last);
+            |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/x86simdsort-static-incl.h:274:1:   required from ‘void x86simdsortStatic::argselect(const T*, size_t*, size_t, size_t, bool, bool, bool) [with T = double; size_t = long unsigned int]’
+        156 |         ISA##_argselect(arr, arg, k, size, hasnan, descending, nans_last); \
+            |                        ^
+      ../numpy/_core/src/npysort/x86_simd_argsort.dispatch.cpp:25:5:   required from here
+         10 |     x86simdsortStatic::argselect(arr, reinterpret_cast<size_t*>(arg), kth, num, true); \
+            |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ../numpy/_core/src/npysort/x86-simd-sort/src/xss-network-keyvaluesort.hpp:275:31: warning: variable ‘j’ set but not used [-Wunused-but-set-variable=]
+        275 |     for (int i = numVecs / 2, j = 0; i < numVecs; i++, j++) {
+            |                               ^
+      ninja: build stopped: subcommand failed.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.

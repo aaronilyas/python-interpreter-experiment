@@ -1,0 +1,92 @@
+{
+ "cp314": {
+  "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+  "sha256": "a4077fcbc4043af06bde0e6739bacc660dcbacb52d39d0f69287031f6113d018",
+  "libs": {
+   "numpy": {
+    "status": "OK",
+    "version": "2.5.5",
+    "gil_after_import": true,
+    "artifact": "numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 2.6
+   },
+   "pydantic": {
+    "status": "OK",
+    "version": "2.14.4",
+    "gil_after_import": true,
+    "artifact": "pydantic-2.14.4-py3-none-any.whl",
+    "install_s": 1.6
+   },
+   "msgspec": {
+    "status": "OK",
+    "version": "0.23.0",
+    "gil_after_import": true,
+    "artifact": "msgspec-0.23.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 0.6
+   },
+   "aiohttp": {
+    "status": "OK",
+    "version": "3.14.5",
+    "gil_after_import": true,
+    "artifact": "aiohttp-3.14.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 2.2
+   },
+   "httpx": {
+    "status": "OK",
+    "version": "0.29.0",
+    "gil_after_import": true,
+    "artifact": "httpx-0.29.0-py3-none-any.whl",
+    "install_s": 0.8
+   },
+   "uvicorn": {
+    "status": "OK",
+    "version": "0.58.0",
+    "gil_after_import": true,
+    "artifact": "uvicorn-0.58.0-py3-none-any.whl",
+    "install_s": 0.7
+   },
+   "zmq": {
+    "status": "OK",
+    "version": "27.3.0",
+    "gil_after_import": true,
+    "artifact": "pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 0.7
+   },
+   "msgpack": {
+    "status": "OK",
+    "version": "1.2.4",
+    "gil_after_import": true,
+    "artifact": "msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 0.6
+   },
+   "uvloop": {
+    "status": "OK",
+    "version": "0.24.0",
+    "gil_after_import": true,
+    "artifact": "uvloop-0.24.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 0.8
+   },
+   "psutil": {
+    "status": "OK",
+    "version": "7.2.2",
+    "gil_after_import": true,
+    "artifact": "psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 0.5
+   },
+   "cryptography": {
+    "status": "OK",
+    "version": "51.0.1",
+    "gil_after_import": true,
+    "artifact": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+    "install_s": 1.1
+   },
+   "torch": {
+    "status": "OK",
+    "version": "2.14.1+cu126",
+    "gil_after_import": true,
+    "artifact": "torch-2.14.1%2Bcu126-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "install_s": 95.5
+   }
+  }
+ }
+}

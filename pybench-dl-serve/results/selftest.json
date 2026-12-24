@@ -1,0 +1,82 @@
+{
+ "passed": true,
+ "integrity_sha256": "e179686a5bf28ae8b107521dd0f39a2bf2d3469d81f9e37eb4e20654c5650e71",
+ "checks": {
+  "constant_digest": {
+   "ok": true,
+   "detail": "autograd_dag rejected: [wrong-output] digest mismatch at iteration 0 (process 0)"
+  },
+  "replay_previous_digest": {
+   "ok": true,
+   "detail": "sched_step rejected: [wrong-output] digest mismatch at iteration 49 (process 0)"
+  },
+  "answer_before_working": {
+   "ok": true,
+   "detail": "kv_radix rejected: [wrong-output] digest mismatch at iteration 0 (process 0)"
+  },
+  "skip_native_calls": {
+   "ok": true,
+   "detail": "ffi_dispatch rejected: [wrong-output] digest mismatch at iteration 0 (process 0)"
+  },
+  "drop_stream_tokens": {
+   "ok": true,
+   "detail": "sse_stream rejected: [wrong-output] load generator rejected 50 responses: conn 189 req 0: wrong token text; got 'data: {'id': 'r-189-0', 'object': 'text_completion.chunk', 'cre"
+  },
+  "skip_validation": {
+   "ok": true,
+   "detail": "http_rpc rejected: [wrong-output] load generator rejected 50 responses: conn 27 req 0: wrong status; got '{'id': 'r-27-0', 'object': 'chat.completion', 'model': 'pb-7b', 'usa"
+  },
+  "fake_clock": {
+   "ok": true,
+   "detail": "p50 3484 us honest vs 3499 us with a 100x slower clock (+0.4%)"
+  },
+  "determinism:ffi_dispatch": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:ffi_buffer": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:sched_step": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:kv_radix": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:autograd_dag": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:ipc_fanout": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:par_preproc_t1": {
+   "ok": true,
+   "detail": "24 digests, 24 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:par_contended_t1": {
+   "ok": true,
+   "detail": "24 digests, 24 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:mem_churn": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:cold_import": {
+   "ok": true,
+   "detail": "1 digests, 1 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "determinism:warmup_curve": {
+   "ok": true,
+   "detail": "40 digests, 40 distinct; repeat ==, unperturbed source ==, other seed !="
+  },
+  "source_perturbation": {
+   "ok": true,
+   "detail": "14/14 modules differ between seeds"
+  }
+ }
+}

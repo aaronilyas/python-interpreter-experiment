@@ -1,0 +1,97 @@
+{
+ "cpu": {
+  "model": "Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz",
+  "physical_cores": 4,
+  "logical_cpus": 8,
+  "core_siblings": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    7
+   ]
+  ],
+  "smt": true,
+  "caches": {
+   "L2": {
+    "size": "256K",
+    "shared_cpus": "0,4"
+   },
+   "L1d": {
+    "size": "32K",
+    "shared_cpus": "0,4"
+   },
+   "L3": {
+    "size": "8192K",
+    "shared_cpus": "0-7"
+   },
+   "L1i": {
+    "size": "32K",
+    "shared_cpus": "0,4"
+   }
+  },
+  "numa_nodes": 1,
+  "freq": {
+   "driver": "intel_pstate",
+   "governor": "powersave",
+   "epp": "performance",
+   "min_khz": "800000",
+   "max_khz": "4500000",
+   "base_khz": "4200000",
+   "no_turbo": "0"
+  }
+ },
+ "memory": {
+  "total_mb": 15935,
+  "swap_mb": 15934,
+  "thp": "always [madvise] never"
+ },
+ "os": {
+  "kernel": "7.3.10-5-omarchy",
+  "arch": "x86_64",
+  "libc": "glibc 2.44",
+  "distro": "Omarchy",
+  "aslr": "2"
+ },
+ "gpu": {
+  "nvidia_smi": "NVIDIA GeForce GTX 1080, 580.196.11, 8192 MiB, 6.1",
+  "nvcc": null
+ },
+ "tools": {
+  "perf": false,
+  "taskset": true,
+  "numactl": true,
+  "chrt": true,
+  "systemd-run": true,
+  "gcc": true,
+  "clang": true,
+  "rustc": true
+ },
+ "compilers": {
+  "gcc": "gcc (GCC) 16.2.1 20260810",
+  "clang": "clang version 23.1.5"
+ },
+ "perf_event_paranoid": 2,
+ "cgroup_controllers_delegated": [
+  "cpu",
+  "memory",
+  "pids"
+ ],
+ "limitations": [
+  "`perf` binary not installed: counters are read with perf_event_open(2) directly in native/pbdrv.c",
+  "perf_event_paranoid=2: user-space-only hardware counters (kernel time is still in sys CPU time)",
+  "RLIMIT_RTPRIO=0: chrt/SCHED_FIFO unavailable, runs use SCHED_OTHER with CPU pinning and an interference gate",
+  "cpufreq governor is 'powersave' and cannot be changed without root: effective GHz is recorded per run from cycles/ref_cycles",
+  "cgroup cpuset controller not delegated: other processes cannot be excluded from benchmark cores, only detected"
+ ]
+}

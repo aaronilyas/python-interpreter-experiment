@@ -1,0 +1,12 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting uvloop
+  Downloading uvloop-0.22.1-graalpy313-graalpy253_313_native-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 3.3 MB/s  0:00:00
+Installing collected packages: uvloop
+Successfully installed uvloop-0.22.1
+
+
+--- import probe ---
+VERSION 0.22.1 GIL_AFTER_IMPORT True

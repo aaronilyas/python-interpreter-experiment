@@ -1,0 +1,92 @@
+{
+ "pypy": {
+  "url": "https://downloads.python.org/pypy/pypy3.12-v8.1.1-linux64.tar.gz",
+  "sha256": "19c877d8afcdf15bd7a05cb757ed7a8ad78a2f974cbbef942c3fc7b1c8586b99",
+  "libs": {
+   "numpy": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "../numpy/_core/src/common/pythoncapi-compat/pythoncapi_compat.h:150:29: error: static declaration of \u2018PyFrame_GetCode\u2019 follows non-static declaration",
+    "artifact": "numpy-2.5.5.tar.gz",
+    "install_s": 147.0
+   },
+   "pydantic": {
+    "status": "OK",
+    "version": "2.14.4",
+    "gil_after_import": null,
+    "artifact": "pydantic-2.14.4-py3-none-any.whl",
+    "install_s": 78.8
+   },
+   "msgspec": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "src/msgspec/_core.c:275:22: error: \u2018PyLongObject\u2019 has no member named \u2018long_value\u2019",
+    "artifact": "msgspec-0.23.0.tar.gz",
+    "install_s": 5.2
+   },
+   "aiohttp": {
+    "status": "OK",
+    "version": "3.14.5",
+    "gil_after_import": null,
+    "artifact": "aiohttp-3.14.5-py3-none-any.whl",
+    "install_s": 2.9
+   },
+   "httpx": {
+    "status": "OK",
+    "version": "0.29.0",
+    "gil_after_import": null,
+    "artifact": "httpx-0.29.0-py3-none-any.whl",
+    "install_s": 1.6
+   },
+   "uvicorn": {
+    "status": "OK",
+    "version": "0.58.0",
+    "gil_after_import": null,
+    "artifact": "uvicorn-0.58.0-py3-none-any.whl",
+    "install_s": 1.5
+   },
+   "zmq": {
+    "status": "OK",
+    "version": "27.3.0",
+    "gil_after_import": null,
+    "artifact": "pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "install_s": 1.5
+   },
+   "msgpack": {
+    "status": "OK",
+    "version": "1.2.4",
+    "gil_after_import": null,
+    "artifact": "msgpack-1.2.4-py3-none-any.whl",
+    "install_s": 4.3
+   },
+   "uvloop": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "uvloop/includes/compat.h:75:12: error: implicit declaration of function \u2018PyContext_CopyCurrent\u2019; did you mean \u2018Context_CopyCurrent\u2019? [-Wimplicit-function-declaration]",
+    "artifact": "uvloop-0.24.0.tar.gz",
+    "install_s": 16.4
+   },
+   "psutil": {
+    "status": "OK",
+    "version": "7.2.2",
+    "gil_after_import": null,
+    "artifact": "psutil-7.2.2-pp312-pypy312_pp81-linux_x86_64.whl",
+    "install_s": 6.1
+   },
+   "cryptography": {
+    "status": "OK",
+    "version": "51.0.1",
+    "gil_after_import": null,
+    "artifact": "cryptography-51.0.1-pp312-pypy312_pp81-linux_x86_64.whl",
+    "install_s": 29.8
+   },
+   "torch": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "ERROR: No matching distribution found for torch==2.14.1+cu126",
+    "artifact": null,
+    "install_s": 1.1
+   }
+  }
+ }
+}

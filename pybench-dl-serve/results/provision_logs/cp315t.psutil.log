@@ -1,0 +1,20 @@
+Collecting psutil
+  Downloading psutil-7.2.2.tar.gz (493 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: psutil
+  Building wheel for psutil (pyproject.toml): started
+  Building wheel for psutil (pyproject.toml): finished with status 'done'
+  Created wheel for psutil: filename=psutil-7.2.2-cp315-cp315t-linux_x86_64.whl size=179477 sha256=970aed902151120058401f00dfbcb47a65b8324347e5180307f3750bea4f512e
+  Stored in directory: ~/.cache/pip/wheels/5b/86/76/377e4c4f0377482324629bbcf63f01928cc063a781d1046527
+Successfully built psutil
+Installing collected packages: psutil
+Successfully installed psutil-7.2.2
+
+
+--- import probe ---
+VERSION 7.2.2 GIL_AFTER_IMPORT False

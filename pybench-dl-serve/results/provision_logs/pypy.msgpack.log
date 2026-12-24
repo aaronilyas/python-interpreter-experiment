@@ -1,0 +1,20 @@
+Collecting msgpack
+  Downloading msgpack-1.2.4.tar.gz (197 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: msgpack
+  Building wheel for msgpack (pyproject.toml): started
+  Building wheel for msgpack (pyproject.toml): finished with status 'done'
+  Created wheel for msgpack: filename=msgpack-1.2.4-py3-none-any.whl size=15581 sha256=fac2c3a1e8350318ae19385579c1d23483b6e53c78b3fe801b2e6b7bc521a8eb
+  Stored in directory: ~/.cache/pip/wheels/fc/b1/a0/ba7e4096b5a0389537ed6efb476751e0ec18c494e38cfaa017
+Successfully built msgpack
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+
+
+--- import probe ---
+VERSION 1.2.4 GIL_AFTER_IMPORT None

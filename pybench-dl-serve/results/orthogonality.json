@@ -1,0 +1,1372 @@
+{
+ "threshold": 0.85,
+ "benchmark_noise_floor": 0.15507663396883564,
+ "benchmark_aa": {
+  "ffi_dispatch": 1.0938998917680753,
+  "ffi_buffer": 1.0337187964793157,
+  "sched_step": 0.9770087547897732,
+  "kv_radix": 0.9498594809822539,
+  "autograd_dag": 0.90892425201191,
+  "sse_stream": 0.8657434239354377,
+  "http_rpc": 0.931508722875053,
+  "ipc_fanout": 0.9925824786397437,
+  "par_preproc_t1": 0.9501927721336016,
+  "par_preproc_t4": 0.9306297387838879,
+  "par_contended_t4": 0.9953512291942742,
+  "mem_churn": 0.9851764006308017,
+  "mem_constrained": 0.9891672919765555,
+  "cold_import": 0.9733784916539081,
+  "warmup_curve": 0.9747659141578874
+ },
+ "runtimes": [
+  "cp314",
+  "cp315-jit",
+  "cp315",
+  "cp315-lazy",
+  "cp315-mimalloc",
+  "cp315-nogc",
+  "cp315t-gil",
+  "cp315t",
+  "graalpy",
+  "pypy",
+  "pypy-nojit"
+ ],
+ "engines": [
+  "cp314",
+  "cp315",
+  "cp315t",
+  "pypy",
+  "graalpy"
+ ],
+ "views": {
+  "all": {
+   "n": 11,
+   "benchmarks": {
+    "ffi_dispatch": {
+     "ffi_dispatch": 1.0,
+     "ffi_buffer": 0.836,
+     "sched_step": 0.327,
+     "kv_radix": 0.573,
+     "autograd_dag": 0.191,
+     "sse_stream": 0.718,
+     "http_rpc": 0.436,
+     "ipc_fanout": 0.773,
+     "par_preproc_t1": 0.573,
+     "par_preproc_t4": 0.427,
+     "par_contended_t4": 0.718,
+     "mem_churn": 0.2,
+     "mem_constrained": 0.169,
+     "cold_import": 0.745,
+     "warmup_curve": 0.855
+    },
+    "ffi_buffer": {
+     "ffi_dispatch": 0.836,
+     "ffi_buffer": 1.0,
+     "sched_step": 0.164,
+     "kv_radix": 0.318,
+     "autograd_dag": -0.055,
+     "sse_stream": 0.555,
+     "http_rpc": 0.427,
+     "ipc_fanout": 0.573,
+     "par_preproc_t1": 0.6,
+     "par_preproc_t4": 0.445,
+     "par_contended_t4": 0.664,
+     "mem_churn": 0.045,
+     "mem_constrained": -0.027,
+     "cold_import": 0.618,
+     "warmup_curve": 0.736
+    },
+    "sched_step": {
+     "ffi_dispatch": 0.327,
+     "ffi_buffer": 0.164,
+     "sched_step": 1.0,
+     "kv_radix": 0.573,
+     "autograd_dag": 0.764,
+     "sse_stream": 0.1,
+     "http_rpc": -0.136,
+     "ipc_fanout": 0.045,
+     "par_preproc_t1": 0.727,
+     "par_preproc_t4": 0.427,
+     "par_contended_t4": -0.009,
+     "mem_churn": 0.227,
+     "mem_constrained": 0.342,
+     "cold_import": -0.082,
+     "warmup_curve": 0.164
+    },
+    "kv_radix": {
+     "ffi_dispatch": 0.573,
+     "ffi_buffer": 0.318,
+     "sched_step": 0.573,
+     "kv_radix": 1.0,
+     "autograd_dag": 0.573,
+     "sse_stream": 0.555,
+     "http_rpc": 0.327,
+     "ipc_fanout": 0.564,
+     "par_preproc_t1": 0.7,
+     "par_preproc_t4": 0.655,
+     "par_contended_t4": 0.564,
+     "mem_churn": 0.291,
+     "mem_constrained": 0.706,
+     "cold_import": 0.473,
+     "warmup_curve": 0.418
+    },
+    "autograd_dag": {
+     "ffi_dispatch": 0.191,
+     "ffi_buffer": -0.055,
+     "sched_step": 0.764,
+     "kv_radix": 0.573,
+     "autograd_dag": 1.0,
+     "sse_stream": 0.164,
+     "http_rpc": -0.218,
+     "ipc_fanout": 0.191,
+     "par_preproc_t1": 0.5,
+     "par_preproc_t4": 0.255,
+     "par_contended_t4": 0.1,
+     "mem_churn": 0.282,
+     "mem_constrained": 0.132,
+     "cold_import": 0.082,
+     "warmup_curve": 0.1
+    },
+    "sse_stream": {
+     "ffi_dispatch": 0.718,
+     "ffi_buffer": 0.555,
+     "sched_step": 0.1,
+     "kv_radix": 0.555,
+     "autograd_dag": 0.164,
+     "sse_stream": 1.0,
+     "http_rpc": 0.718,
+     "ipc_fanout": 0.873,
+     "par_preproc_t1": 0.318,
+     "par_preproc_t4": 0.291,
+     "par_contended_t4": 0.673,
+     "mem_churn": -0.109,
+     "mem_constrained": 0.301,
+     "cold_import": 0.873,
+     "warmup_curve": 0.836
+    },
+    "http_rpc": {
+     "ffi_dispatch": 0.436,
+     "ffi_buffer": 0.427,
+     "sched_step": -0.136,
+     "kv_radix": 0.327,
+     "autograd_dag": -0.218,
+     "sse_stream": 0.718,
+     "http_rpc": 1.0,
+     "ipc_fanout": 0.445,
+     "par_preproc_t1": 0.173,
+     "par_preproc_t4": 0.309,
+     "par_contended_t4": 0.545,
+     "mem_churn": -0.309,
+     "mem_constrained": 0.287,
+     "cold_import": 0.445,
+     "warmup_curve": 0.727
+    },
+    "ipc_fanout": {
+     "ffi_dispatch": 0.773,
+     "ffi_buffer": 0.573,
+     "sched_step": 0.045,
+     "kv_radix": 0.564,
+     "autograd_dag": 0.191,
+     "sse_stream": 0.873,
+     "http_rpc": 0.445,
+     "ipc_fanout": 1.0,
+     "par_preproc_t1": 0.364,
+     "par_preproc_t4": 0.182,
+     "par_contended_t4": 0.636,
+     "mem_churn": 0.118,
+     "mem_constrained": 0.264,
+     "cold_import": 0.973,
+     "warmup_curve": 0.691
+    },
+    "par_preproc_t1": {
+     "ffi_dispatch": 0.573,
+     "ffi_buffer": 0.6,
+     "sched_step": 0.727,
+     "kv_radix": 0.7,
+     "autograd_dag": 0.5,
+     "sse_stream": 0.318,
+     "http_rpc": 0.173,
+     "ipc_fanout": 0.364,
+     "par_preproc_t1": 1.0,
+     "par_preproc_t4": 0.573,
+     "par_contended_t4": 0.264,
+     "mem_churn": 0.409,
+     "mem_constrained": 0.383,
+     "cold_import": 0.282,
+     "warmup_curve": 0.409
+    },
+    "par_preproc_t4": {
+     "ffi_dispatch": 0.427,
+     "ffi_buffer": 0.445,
+     "sched_step": 0.427,
+     "kv_radix": 0.655,
+     "autograd_dag": 0.255,
+     "sse_stream": 0.291,
+     "http_rpc": 0.309,
+     "ipc_fanout": 0.182,
+     "par_preproc_t1": 0.573,
+     "par_preproc_t4": 1.0,
+     "par_contended_t4": 0.609,
+     "mem_churn": 0.164,
+     "mem_constrained": 0.61,
+     "cold_import": 0.145,
+     "warmup_curve": 0.382
+    },
+    "par_contended_t4": {
+     "ffi_dispatch": 0.718,
+     "ffi_buffer": 0.664,
+     "sched_step": -0.009,
+     "kv_radix": 0.564,
+     "autograd_dag": 0.1,
+     "sse_stream": 0.673,
+     "http_rpc": 0.545,
+     "ipc_fanout": 0.636,
+     "par_preproc_t1": 0.264,
+     "par_preproc_t4": 0.609,
+     "par_contended_t4": 1.0,
+     "mem_churn": -0.127,
+     "mem_constrained": 0.205,
+     "cold_import": 0.673,
+     "warmup_curve": 0.673
+    },
+    "mem_churn": {
+     "ffi_dispatch": 0.2,
+     "ffi_buffer": 0.045,
+     "sched_step": 0.227,
+     "kv_radix": 0.291,
+     "autograd_dag": 0.282,
+     "sse_stream": -0.109,
+     "http_rpc": -0.309,
+     "ipc_fanout": 0.118,
+     "par_preproc_t1": 0.409,
+     "par_preproc_t4": 0.164,
+     "par_contended_t4": -0.127,
+     "mem_churn": 1.0,
+     "mem_constrained": 0.118,
+     "cold_import": 0.082,
+     "warmup_curve": 0.073
+    },
+    "mem_constrained": {
+     "ffi_dispatch": 0.169,
+     "ffi_buffer": -0.027,
+     "sched_step": 0.342,
+     "kv_radix": 0.706,
+     "autograd_dag": 0.132,
+     "sse_stream": 0.301,
+     "http_rpc": 0.287,
+     "ipc_fanout": 0.264,
+     "par_preproc_t1": 0.383,
+     "par_preproc_t4": 0.61,
+     "par_contended_t4": 0.205,
+     "mem_churn": 0.118,
+     "mem_constrained": 1.0,
+     "cold_import": 0.15,
+     "warmup_curve": 0.077
+    },
+    "cold_import": {
+     "ffi_dispatch": 0.745,
+     "ffi_buffer": 0.618,
+     "sched_step": -0.082,
+     "kv_radix": 0.473,
+     "autograd_dag": 0.082,
+     "sse_stream": 0.873,
+     "http_rpc": 0.445,
+     "ipc_fanout": 0.973,
+     "par_preproc_t1": 0.282,
+     "par_preproc_t4": 0.145,
+     "par_contended_t4": 0.673,
+     "mem_churn": 0.082,
+     "mem_constrained": 0.15,
+     "cold_import": 1.0,
+     "warmup_curve": 0.691
+    },
+    "warmup_curve": {
+     "ffi_dispatch": 0.855,
+     "ffi_buffer": 0.736,
+     "sched_step": 0.164,
+     "kv_radix": 0.418,
+     "autograd_dag": 0.1,
+     "sse_stream": 0.836,
+     "http_rpc": 0.727,
+     "ipc_fanout": 0.691,
+     "par_preproc_t1": 0.409,
+     "par_preproc_t4": 0.382,
+     "par_contended_t4": 0.673,
+     "mem_churn": 0.073,
+     "mem_constrained": 0.077,
+     "cold_import": 0.691,
+     "warmup_curve": 1.0
+    }
+   },
+   "axes": {
+    "dl_ffi": {
+     "dl_ffi": 1.0,
+     "dl_control": 0.518,
+     "net_serve": 0.382,
+     "parallel_scale": 0.327,
+     "mem_gc": 0.027,
+     "cold_warmup": 0.727
+    },
+    "dl_control": {
+     "dl_ffi": 0.518,
+     "dl_control": 1.0,
+     "net_serve": 0.1,
+     "parallel_scale": 0.664,
+     "mem_gc": 0.227,
+     "cold_warmup": 0.5
+    },
+    "net_serve": {
+     "dl_ffi": 0.382,
+     "dl_control": 0.1,
+     "net_serve": 1.0,
+     "parallel_scale": 0.255,
+     "mem_gc": -0.255,
+     "cold_warmup": 0.6
+    },
+    "parallel_scale": {
+     "dl_ffi": 0.327,
+     "dl_control": 0.664,
+     "net_serve": 0.255,
+     "parallel_scale": 1.0,
+     "mem_gc": 0.055,
+     "cold_warmup": 0.345
+    },
+    "mem_gc": {
+     "dl_ffi": 0.027,
+     "dl_control": 0.227,
+     "net_serve": -0.255,
+     "parallel_scale": 0.055,
+     "mem_gc": 1.0,
+     "cold_warmup": 0.055
+    },
+    "cold_warmup": {
+     "dl_ffi": 0.727,
+     "dl_control": 0.5,
+     "net_serve": 0.6,
+     "parallel_scale": 0.345,
+     "mem_gc": 0.055,
+     "cold_warmup": 1.0
+    }
+   },
+   "high_pairs": [
+    {
+     "a": "ffi_dispatch",
+     "b": "warmup_curve",
+     "r": 0.855,
+     "ci95": [
+      0.43,
+      0.99
+     ],
+     "n": 11,
+     "same_axis": false,
+     "separation": {
+      "kind": "none",
+      "switch": "lazy imports",
+      "effect_a": 0.9689527308064044,
+      "effect_b": 0.8671513925169473
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "ipc_fanout",
+     "r": 0.873,
+     "ci95": [
+      0.53,
+      0.97
+     ],
+     "n": 11,
+     "same_axis": true,
+     "separation": {
+      "kind": "size only",
+      "switch": "JIT (PyPy)",
+      "effect_a": 2.6837175638602155,
+      "effect_b": 1.646834279087989
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "cold_import",
+     "r": 0.873,
+     "ci95": [
+      0.59,
+      0.98
+     ],
+     "n": 11,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 2.6837175638602155,
+      "effect_b": 0.8693215480646742
+     }
+    },
+    {
+     "a": "ipc_fanout",
+     "b": "cold_import",
+     "r": 0.973,
+     "ci95": [
+      0.85,
+      1.0
+     ],
+     "n": 11,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.646834279087989,
+      "effect_b": 0.8693215480646742
+     }
+    }
+   ],
+   "high_axis_pairs": [],
+   "null_rate": 0.0015,
+   "mean_abs_cross_axis_r": 0.38425361509027295
+  },
+  "engines": {
+   "n": 5,
+   "benchmarks": {
+    "ffi_dispatch": {
+     "ffi_dispatch": 1.0,
+     "ffi_buffer": 0.7,
+     "sched_step": -0.1,
+     "kv_radix": 0.3,
+     "autograd_dag": -0.5,
+     "sse_stream": 0.9,
+     "http_rpc": 0.5,
+     "ipc_fanout": 1.0,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": 0.2,
+     "par_contended_t4": 0.7,
+     "mem_churn": 0.4,
+     "mem_constrained": 0.3,
+     "cold_import": 1.0,
+     "warmup_curve": 0.9
+    },
+    "ffi_buffer": {
+     "ffi_dispatch": 0.7,
+     "ffi_buffer": 1.0,
+     "sched_step": -0.6,
+     "kv_radix": 0.0,
+     "autograd_dag": -0.8,
+     "sse_stream": 0.6,
+     "http_rpc": 0.4,
+     "ipc_fanout": 0.7,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": 0.3,
+     "par_contended_t4": 0.7,
+     "mem_churn": 0.1,
+     "mem_constrained": 0.0,
+     "cold_import": 0.7,
+     "warmup_curve": 0.6
+    },
+    "sched_step": {
+     "ffi_dispatch": -0.1,
+     "ffi_buffer": -0.6,
+     "sched_step": 1.0,
+     "kv_radix": 0.6,
+     "autograd_dag": 0.9,
+     "sse_stream": -0.2,
+     "http_rpc": -0.2,
+     "ipc_fanout": -0.1,
+     "par_preproc_t1": 0.5,
+     "par_preproc_t4": -0.1,
+     "par_contended_t4": -0.5,
+     "mem_churn": 0.7,
+     "mem_constrained": 0.6,
+     "cold_import": -0.1,
+     "warmup_curve": -0.2
+    },
+    "kv_radix": {
+     "ffi_dispatch": 0.3,
+     "ffi_buffer": 0.0,
+     "sched_step": 0.6,
+     "kv_radix": 1.0,
+     "autograd_dag": 0.3,
+     "sse_stream": 0.4,
+     "http_rpc": 0.6,
+     "ipc_fanout": 0.3,
+     "par_preproc_t1": 0.7,
+     "par_preproc_t4": 0.7,
+     "par_contended_t4": 0.3,
+     "mem_churn": 0.9,
+     "mem_constrained": 1.0,
+     "cold_import": 0.3,
+     "warmup_curve": 0.4
+    },
+    "autograd_dag": {
+     "ffi_dispatch": -0.5,
+     "ffi_buffer": -0.8,
+     "sched_step": 0.9,
+     "kv_radix": 0.3,
+     "autograd_dag": 1.0,
+     "sse_stream": -0.6,
+     "http_rpc": -0.5,
+     "ipc_fanout": -0.5,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": -0.3,
+     "par_contended_t4": -0.8,
+     "mem_churn": 0.4,
+     "mem_constrained": 0.3,
+     "cold_import": -0.5,
+     "warmup_curve": -0.6
+    },
+    "sse_stream": {
+     "ffi_dispatch": 0.9,
+     "ffi_buffer": 0.6,
+     "sched_step": -0.2,
+     "kv_radix": 0.4,
+     "autograd_dag": -0.6,
+     "sse_stream": 1.0,
+     "http_rpc": 0.8,
+     "ipc_fanout": 0.9,
+     "par_preproc_t1": 0.1,
+     "par_preproc_t4": 0.5,
+     "par_contended_t4": 0.9,
+     "mem_churn": 0.3,
+     "mem_constrained": 0.4,
+     "cold_import": 0.9,
+     "warmup_curve": 1.0
+    },
+    "http_rpc": {
+     "ffi_dispatch": 0.5,
+     "ffi_buffer": 0.4,
+     "sched_step": -0.2,
+     "kv_radix": 0.6,
+     "autograd_dag": -0.5,
+     "sse_stream": 0.8,
+     "http_rpc": 1.0,
+     "ipc_fanout": 0.5,
+     "par_preproc_t1": 0.1,
+     "par_preproc_t4": 0.9,
+     "par_contended_t4": 0.9,
+     "mem_churn": 0.3,
+     "mem_constrained": 0.6,
+     "cold_import": 0.5,
+     "warmup_curve": 0.8
+    },
+    "ipc_fanout": {
+     "ffi_dispatch": 1.0,
+     "ffi_buffer": 0.7,
+     "sched_step": -0.1,
+     "kv_radix": 0.3,
+     "autograd_dag": -0.5,
+     "sse_stream": 0.9,
+     "http_rpc": 0.5,
+     "ipc_fanout": 1.0,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": 0.2,
+     "par_contended_t4": 0.7,
+     "mem_churn": 0.4,
+     "mem_constrained": 0.3,
+     "cold_import": 1.0,
+     "warmup_curve": 0.9
+    },
+    "par_preproc_t1": {
+     "ffi_dispatch": 0.3,
+     "ffi_buffer": 0.3,
+     "sched_step": 0.5,
+     "kv_radix": 0.7,
+     "autograd_dag": 0.3,
+     "sse_stream": 0.1,
+     "http_rpc": 0.1,
+     "ipc_fanout": 0.3,
+     "par_preproc_t1": 1.0,
+     "par_preproc_t4": 0.3,
+     "par_contended_t4": 0.0,
+     "mem_churn": 0.9,
+     "mem_constrained": 0.7,
+     "cold_import": 0.3,
+     "warmup_curve": 0.1
+    },
+    "par_preproc_t4": {
+     "ffi_dispatch": 0.2,
+     "ffi_buffer": 0.3,
+     "sched_step": -0.1,
+     "kv_radix": 0.7,
+     "autograd_dag": -0.3,
+     "sse_stream": 0.5,
+     "http_rpc": 0.9,
+     "ipc_fanout": 0.2,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": 1.0,
+     "par_contended_t4": 0.7,
+     "mem_churn": 0.4,
+     "mem_constrained": 0.7,
+     "cold_import": 0.2,
+     "warmup_curve": 0.5
+    },
+    "par_contended_t4": {
+     "ffi_dispatch": 0.7,
+     "ffi_buffer": 0.7,
+     "sched_step": -0.5,
+     "kv_radix": 0.3,
+     "autograd_dag": -0.8,
+     "sse_stream": 0.9,
+     "http_rpc": 0.9,
+     "ipc_fanout": 0.7,
+     "par_preproc_t1": 0.0,
+     "par_preproc_t4": 0.7,
+     "par_contended_t4": 1.0,
+     "mem_churn": 0.1,
+     "mem_constrained": 0.3,
+     "cold_import": 0.7,
+     "warmup_curve": 0.9
+    },
+    "mem_churn": {
+     "ffi_dispatch": 0.4,
+     "ffi_buffer": 0.1,
+     "sched_step": 0.7,
+     "kv_radix": 0.9,
+     "autograd_dag": 0.4,
+     "sse_stream": 0.3,
+     "http_rpc": 0.3,
+     "ipc_fanout": 0.4,
+     "par_preproc_t1": 0.9,
+     "par_preproc_t4": 0.4,
+     "par_contended_t4": 0.1,
+     "mem_churn": 1.0,
+     "mem_constrained": 0.9,
+     "cold_import": 0.4,
+     "warmup_curve": 0.3
+    },
+    "mem_constrained": {
+     "ffi_dispatch": 0.3,
+     "ffi_buffer": 0.0,
+     "sched_step": 0.6,
+     "kv_radix": 1.0,
+     "autograd_dag": 0.3,
+     "sse_stream": 0.4,
+     "http_rpc": 0.6,
+     "ipc_fanout": 0.3,
+     "par_preproc_t1": 0.7,
+     "par_preproc_t4": 0.7,
+     "par_contended_t4": 0.3,
+     "mem_churn": 0.9,
+     "mem_constrained": 1.0,
+     "cold_import": 0.3,
+     "warmup_curve": 0.4
+    },
+    "cold_import": {
+     "ffi_dispatch": 1.0,
+     "ffi_buffer": 0.7,
+     "sched_step": -0.1,
+     "kv_radix": 0.3,
+     "autograd_dag": -0.5,
+     "sse_stream": 0.9,
+     "http_rpc": 0.5,
+     "ipc_fanout": 1.0,
+     "par_preproc_t1": 0.3,
+     "par_preproc_t4": 0.2,
+     "par_contended_t4": 0.7,
+     "mem_churn": 0.4,
+     "mem_constrained": 0.3,
+     "cold_import": 1.0,
+     "warmup_curve": 0.9
+    },
+    "warmup_curve": {
+     "ffi_dispatch": 0.9,
+     "ffi_buffer": 0.6,
+     "sched_step": -0.2,
+     "kv_radix": 0.4,
+     "autograd_dag": -0.6,
+     "sse_stream": 1.0,
+     "http_rpc": 0.8,
+     "ipc_fanout": 0.9,
+     "par_preproc_t1": 0.1,
+     "par_preproc_t4": 0.5,
+     "par_contended_t4": 0.9,
+     "mem_churn": 0.3,
+     "mem_constrained": 0.4,
+     "cold_import": 0.9,
+     "warmup_curve": 1.0
+    }
+   },
+   "axes": {
+    "dl_ffi": {
+     "dl_ffi": 1.0,
+     "dl_control": 0.3,
+     "net_serve": 0.6,
+     "parallel_scale": 0.1,
+     "mem_gc": 0.3,
+     "cold_warmup": 0.9
+    },
+    "dl_control": {
+     "dl_ffi": 0.3,
+     "dl_control": 1.0,
+     "net_serve": 0.1,
+     "parallel_scale": 0.4,
+     "mem_gc": 1.0,
+     "cold_warmup": 0.4
+    },
+    "net_serve": {
+     "dl_ffi": 0.6,
+     "dl_control": 0.1,
+     "net_serve": 1.0,
+     "parallel_scale": 0.7,
+     "mem_gc": 0.1,
+     "cold_warmup": 0.7
+    },
+    "parallel_scale": {
+     "dl_ffi": 0.1,
+     "dl_control": 0.4,
+     "net_serve": 0.7,
+     "parallel_scale": 1.0,
+     "mem_gc": 0.4,
+     "cold_warmup": 0.2
+    },
+    "mem_gc": {
+     "dl_ffi": 0.3,
+     "dl_control": 1.0,
+     "net_serve": 0.1,
+     "parallel_scale": 0.4,
+     "mem_gc": 1.0,
+     "cold_warmup": 0.4
+    },
+    "cold_warmup": {
+     "dl_ffi": 0.9,
+     "dl_control": 0.4,
+     "net_serve": 0.7,
+     "parallel_scale": 0.2,
+     "mem_gc": 0.4,
+     "cold_warmup": 1.0
+    }
+   },
+   "high_pairs": [
+    {
+     "a": "ffi_dispatch",
+     "b": "sse_stream",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "size only",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.2867667423894262,
+      "effect_b": 2.6837175638602155
+     }
+    },
+    {
+     "a": "ffi_dispatch",
+     "b": "ipc_fanout",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "size only",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.2867667423894262,
+      "effect_b": 1.646834279087989
+     }
+    },
+    {
+     "a": "ffi_dispatch",
+     "b": "cold_import",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "lazy imports",
+      "effect_a": 0.9689527308064044,
+      "effect_b": 1.6212368966686044
+     }
+    },
+    {
+     "a": "ffi_dispatch",
+     "b": "warmup_curve",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "none",
+      "switch": "lazy imports",
+      "effect_a": 0.9689527308064044,
+      "effect_b": 0.8671513925169473
+     }
+    },
+    {
+     "a": "sched_step",
+     "b": "autograd_dag",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": true,
+     "separation": {
+      "kind": "one moves",
+      "switch": "cycle GC off",
+      "effect_a": 0.9536427900823169,
+      "effect_b": 1.1266673116198112
+     }
+    },
+    {
+     "a": "kv_radix",
+     "b": "mem_churn",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "free-threaded build",
+      "effect_a": 0.8843123166021724,
+      "effect_b": 0.6194832280201561
+     }
+    },
+    {
+     "a": "kv_radix",
+     "b": "mem_constrained",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 5.857282324066761,
+      "effect_b": 1.0284049883192905
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "ipc_fanout",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": true,
+     "separation": {
+      "kind": "size only",
+      "switch": "JIT (PyPy)",
+      "effect_a": 2.6837175638602155,
+      "effect_b": 1.646834279087989
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "par_contended_t4",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "GIL removed",
+      "effect_a": 1.018294405279463,
+      "effect_b": 1.4832124714486852
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "cold_import",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 2.6837175638602155,
+      "effect_b": 0.8693215480646742
+     }
+    },
+    {
+     "a": "sse_stream",
+     "b": "warmup_curve",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "size only",
+      "switch": "JIT (PyPy)",
+      "effect_a": 2.6837175638602155,
+      "effect_b": 1.3621036186720408
+     }
+    },
+    {
+     "a": "http_rpc",
+     "b": "par_preproc_t4",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "GIL removed",
+      "effect_a": 0.9787522077050407,
+      "effect_b": 3.5510512720881944
+     }
+    },
+    {
+     "a": "http_rpc",
+     "b": "par_contended_t4",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "GIL removed",
+      "effect_a": 0.9787522077050407,
+      "effect_b": 1.4832124714486852
+     }
+    },
+    {
+     "a": "ipc_fanout",
+     "b": "cold_import",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.646834279087989,
+      "effect_b": 0.8693215480646742
+     }
+    },
+    {
+     "a": "ipc_fanout",
+     "b": "warmup_curve",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "lazy imports",
+      "effect_a": 1.0292565975681178,
+      "effect_b": 0.8671513925169473
+     }
+    },
+    {
+     "a": "par_preproc_t1",
+     "b": "mem_churn",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "free-threaded build",
+      "effect_a": 0.9202249242247126,
+      "effect_b": 0.6194832280201561
+     }
+    },
+    {
+     "a": "par_contended_t4",
+     "b": "warmup_curve",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": false,
+     "separation": {
+      "kind": "one moves",
+      "switch": "GIL removed",
+      "effect_a": 1.4832124714486852,
+      "effect_b": 1.0295130499587637
+     }
+    },
+    {
+     "a": "mem_churn",
+     "b": "mem_constrained",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": true,
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.6536237145201576,
+      "effect_b": 1.0284049883192905
+     }
+    },
+    {
+     "a": "cold_import",
+     "b": "warmup_curve",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "n": 5,
+     "same_axis": true,
+     "separation": {
+      "kind": "one moves",
+      "switch": "lazy imports",
+      "effect_a": 1.6212368966686044,
+      "effect_b": 0.8671513925169473
+     }
+    }
+   ],
+   "high_axis_pairs": [
+    {
+     "a": "dl_ffi",
+     "b": "cold_warmup",
+     "r": 0.9,
+     "ci95": [
+      0.11,
+      1.0
+     ],
+     "separation": {
+      "kind": "one moves",
+      "switch": "JIT (PyPy)",
+      "effect_a": 1.473276030887103,
+      "effect_b": 1.0881663597118196
+     }
+    },
+    {
+     "a": "dl_control",
+     "b": "mem_gc",
+     "r": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "separation": {
+      "kind": "one moves",
+      "switch": "free-threaded build",
+      "effect_a": 0.9117637522324955,
+      "effect_b": 0.7852064033654562
+     }
+    }
+   ],
+   "null_rate": 0.08333333333333333,
+   "mean_abs_cross_axis_r": 0.4913978494623655
+  }
+ },
+ "benchmark_ratios": {
+  "ffi_dispatch": {
+   "cp314": 0.9868726257154902,
+   "cp315-jit": 1.060279376055537,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9689527308064044,
+   "cp315-mimalloc": 0.9813126685071076,
+   "cp315-nogc": 0.9879546063186109,
+   "cp315t-gil": 0.835904579295568,
+   "cp315t": 0.856751783990229,
+   "graalpy": 0.04245119710991233,
+   "pypy": 0.09601971549292684,
+   "pypy-nojit": 0.07462091794090486
+  },
+  "ffi_buffer": {
+   "cp314": 1.0775076099762129,
+   "cp315-jit": 1.0620283456661646,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9976456707344652,
+   "cp315-mimalloc": 1.0182355984142721,
+   "cp315-nogc": 1.0041547703605218,
+   "cp315t-gil": 0.9906697811382851,
+   "cp315t": 1.0018728732102276,
+   "graalpy": 0.091425514426289,
+   "pypy": 0.2320154439840552,
+   "pypy-nojit": 0.13754616166796693
+  },
+  "sched_step": {
+   "cp314": 0.9629437335731337,
+   "cp315-jit": 1.174351971471966,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9418757810826252,
+   "cp315-mimalloc": 0.9566558163273466,
+   "cp315-nogc": 0.9536427900823169,
+   "cp315t-gil": 0.902517737332435,
+   "cp315t": 0.8245001996332307,
+   "graalpy": 0.9740224806904493,
+   "pypy": 2.223620865131827,
+   "pypy-nojit": 0.24142824417342762
+  },
+  "kv_radix": {
+   "cp314": 0.8694244780973408,
+   "cp315-jit": 1.0799163111416146,
+   "cp315": 1.0,
+   "cp315-lazy": 1.0111299597402221,
+   "cp315-mimalloc": 0.9215554094606121,
+   "cp315-nogc": 0.9902321501066005,
+   "cp315t-gil": 0.8843123166021724,
+   "cp315t": 0.8916274953391979,
+   "graalpy": 0.544312953625536,
+   "pypy": 1.0327554130961794,
+   "pypy-nojit": 0.17631989649068658
+  },
+  "autograd_dag": {
+   "cp314": 0.9541564227086996,
+   "cp315-jit": 0.9959023099341097,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9896110764624316,
+   "cp315-mimalloc": 0.9670493724567341,
+   "cp315-nogc": 1.1266673116198112,
+   "cp315t-gil": 0.9496980534526648,
+   "cp315t": 0.9513512729454768,
+   "graalpy": 1.0286083234337797,
+   "pypy": 1.7642662584354873,
+   "pypy-nojit": 0.23443677636351704
+  },
+  "sse_stream": {
+   "cp314": 0.8842457131551346,
+   "cp315-jit": 0.9637046160069243,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9826483637656688,
+   "cp315-mimalloc": 1.0087982263830495,
+   "cp315-nogc": 0.9802436464320072,
+   "cp315t-gil": 0.9394527943595761,
+   "cp315t": 0.9566395245205142,
+   "graalpy": 0.42014058678482447,
+   "pypy": 0.7077143497988689,
+   "pypy-nojit": 0.2637067176252721
+  },
+  "http_rpc": {
+   "cp314": 0.9254176499965704,
+   "cp315-jit": 0.9724892465033456,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9648904301050307,
+   "cp315-mimalloc": 1.2331352409845122,
+   "cp315-nogc": 0.968577474737144,
+   "cp315t-gil": 1.1483593932438438,
+   "cp315t": 1.123959291376233,
+   "graalpy": 0.20174245356288423,
+   "pypy": 0.9571623066898702,
+   "pypy-nojit": 0.3602625125870179
+  },
+  "ipc_fanout": {
+   "cp314": 0.9675054717782645,
+   "cp315-jit": 0.9871538349123541,
+   "cp315": 1.0,
+   "cp315-lazy": 1.0292565975681178,
+   "cp315-mimalloc": 0.9895414062504552,
+   "cp315-nogc": 1.0179416196770257,
+   "cp315t-gil": 0.9652507936088968,
+   "cp315t": 0.9557005989831627,
+   "graalpy": 0.19741978032698754,
+   "pypy": 0.9303265706486896,
+   "pypy-nojit": 0.5649181477834558
+  },
+  "par_preproc_t1": {
+   "cp314": 1.010172770263139,
+   "cp315-jit": 1.050589832714041,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9960422197591811,
+   "cp315-mimalloc": 1.0083222722838558,
+   "cp315-nogc": 1.003566826379354,
+   "cp315t-gil": 0.9202249242247126,
+   "cp315t": 0.8933197270841279,
+   "graalpy": 0.7879027479266094,
+   "pypy": 1.7974156219975508,
+   "pypy-nojit": 0.3032657771966276
+  },
+  "par_preproc_t4": {
+   "cp314": 0.992978611752288,
+   "cp315-jit": 1.029713255951279,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9917248565427175,
+   "cp315-mimalloc": 0.9887735399576613,
+   "cp315-nogc": 0.9861184229756825,
+   "cp315t-gil": 0.8921689725768239,
+   "cp315t": 3.168137764986548,
+   "graalpy": 0.8131778932724807,
+   "pypy": 1.378623430444672,
+   "pypy-nojit": 0.2874576079676751
+  },
+  "par_contended_t4": {
+   "cp314": 0.9781611925533471,
+   "cp315-jit": 1.064128335769031,
+   "cp315": 1.0,
+   "cp315-lazy": 1.0166421003003092,
+   "cp315-mimalloc": 0.9880128258408689,
+   "cp315-nogc": 1.0192912588872758,
+   "cp315t-gil": 0.8003349953809824,
+   "cp315t": 1.1870668464858989,
+   "graalpy": 0.2576341927318048,
+   "pypy": 0.5908723417455326,
+   "pypy-nojit": 0.10187084151138796
+  },
+  "mem_churn": {
+   "cp314": 0.9984376459017772,
+   "cp315-jit": 0.9906118940374442,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9893044108601322,
+   "cp315-mimalloc": 0.9497474286133462,
+   "cp315-nogc": 1.4035813107411201,
+   "cp315t-gil": 0.6194832280201561,
+   "cp315t": 0.622763791176727,
+   "graalpy": 0.5238978772162709,
+   "pypy": 2.738065422285884,
+   "pypy-nojit": 1.6557971431126974
+  },
+  "mem_constrained": {
+   "cp314": 0.9908992425855063,
+   "cp315-jit": 0.9985514642040405,
+   "cp315": 1.0,
+   "cp315-lazy": 1.004822646042574,
+   "cp315-mimalloc": 0.993123052044852,
+   "cp315-nogc": 0.0,
+   "cp315t-gil": 0.9952635809956987,
+   "cp315t": 0.9951709124004577,
+   "graalpy": 0.1199378129036557,
+   "pypy": 1.004822646042574,
+   "pypy-nojit": 0.9770690121648896
+  },
+  "cold_import": {
+   "cp314": 0.9226185821810741,
+   "cp315-jit": 0.9929096638204158,
+   "cp315": 1.0,
+   "cp315-lazy": 1.6212368966686044,
+   "cp315-mimalloc": 1.0019900888262383,
+   "cp315-nogc": 1.021376147361708,
+   "cp315t-gil": 0.7919438359795606,
+   "cp315t": 0.9044182495031404,
+   "graalpy": 0.13586471831455538,
+   "pypy": 0.5214449426428467,
+   "pypy-nojit": 0.5998297681723325
+  },
+  "warmup_curve": {
+   "cp314": 0.9196682053634037,
+   "cp315-jit": 0.9703887685685477,
+   "cp315": 1.0,
+   "cp315-lazy": 0.8671513925169473,
+   "cp315-mimalloc": 0.9953238445979711,
+   "cp315-nogc": 0.9749560752912332,
+   "cp315t-gil": 0.9000141739725729,
+   "cp315t": 0.9265763372526209,
+   "graalpy": 0.08436356972339851,
+   "pypy": 0.31052625567300823,
+   "pypy-nojit": 0.2279755015817008
+  }
+ },
+ "axis_ratios": {
+  "dl_ffi": {
+   "cp314": 1.0311948236321047,
+   "cp315-jit": 1.0611535005343078,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9831945367196397,
+   "cp315-mimalloc": 0.9996036675847288,
+   "cp315-nogc": 0.996021752189421,
+   "cp315t-gil": 0.9100029706672559,
+   "cp315t": 0.9264752406051006,
+   "graalpy": 0.06229865595488821,
+   "pypy": 0.14925835628638714,
+   "pypy-nojit": 0.10131051694129191
+  },
+  "dl_control": {
+   "cp314": 0.927863556877601,
+   "cp315-jit": 1.0809402964660926,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9804415744439697,
+   "cp315-mimalloc": 0.9482188956768859,
+   "cp315-nogc": 1.0208755803225722,
+   "cp315t-gil": 0.9117637522324955,
+   "cp315t": 0.8876430841773241,
+   "graalpy": 0.8170009501013202,
+   "pypy": 1.5941925782617707,
+   "pypy-nojit": 0.21529719898751873
+  },
+  "net_serve": {
+   "cp314": 0.9250986710437492,
+   "cp315-jit": 0.9744013148253671,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9918970484826949,
+   "cp315-mimalloc": 1.0717241002282982,
+   "cp315-nogc": 0.9886982317065869,
+   "cp315t-gil": 1.0135946720609408,
+   "cp315t": 1.009114051099296,
+   "graalpy": 0.2557766334048634,
+   "pypy": 0.8573529990023199,
+   "pypy-nojit": 0.3772031096583859
+  },
+  "parallel_scale": {
+   "cp314": 0.9936848309436371,
+   "cp315-jit": 1.0480479874005109,
+   "cp315": 1.0,
+   "cp315-lazy": 1.0014109719907227,
+   "cp315-mimalloc": 0.9949920090221782,
+   "cp315-nogc": 1.0029005968600566,
+   "cp315t-gil": 0.8693693099613445,
+   "cp315t": 1.4977134143471633,
+   "graalpy": 0.5485554825691265,
+   "pypy": 1.1355230199913446,
+   "pypy-nojit": 0.20708518724122613
+  },
+  "mem_gc": {
+   "cp314": 0.9946613027020439,
+   "cp315-jit": 0.9945737565656092,
+   "cp315": 1.0,
+   "cp315-lazy": 0.9970333373875058,
+   "cp315-mimalloc": 0.9711931141519881,
+   "cp315-nogc": 0.0,
+   "cp315t-gil": 0.7852064033654562,
+   "cp315t": 0.7872460925754484,
+   "graalpy": 0.25066943487028387,
+   "pypy": 1.6586953133891045,
+   "pypy-nojit": 1.2719387088089464
+  },
+  "cold_warmup": {
+   "cp314": 0.9211422125325689,
+   "cp315-jit": 0.9815846300622805,
+   "cp315": 1.0,
+   "cp315-lazy": 1.1856887587162301,
+   "cp315-mimalloc": 0.9986514043747168,
+   "cp315-nogc": 0.9978962270836839,
+   "cp315t-gil": 0.8442515486345376,
+   "cp315t": 0.9154302534704907,
+   "graalpy": 0.10706088284933901,
+   "pypy": 0.4023957574062005,
+   "pypy-nojit": 0.36979249892706423
+  }
+ }
+}

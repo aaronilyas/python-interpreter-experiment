@@ -1,0 +1,12 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting numpy
+  Downloading numpy-2.4.4-graalpy313-graalpy253_313_native-manylinux_2_27_x86_64.whl (19.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.7/19.7 MB 11.7 MB/s  0:00:01
+Installing collected packages: numpy
+Successfully installed numpy-2.4.4
+
+
+--- import probe ---
+VERSION 2.4.4 GIL_AFTER_IMPORT True

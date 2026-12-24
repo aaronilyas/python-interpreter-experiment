@@ -1,0 +1,16 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Requirement already satisfied: msgspec in ./.envs/graalpy/lib/python3.13/site-packages (0.23.0)
+
+
+--- import probe ---
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    m = importlib.import_module(sys.argv[1])
+  File "~/python-interpreter-experiment/pybench-dl-serve/.envs/base/graalpy/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/python-interpreter-experiment/pybench-dl-serve/.envs/graalpy/lib/python3.13/site-packages/msgspec/__init__.py", line 1, in <module>
+    from ._core import (
+    ...<15 lines>...
+    )
+AttributeError: module 'abc' has no attribute '_abc_init'

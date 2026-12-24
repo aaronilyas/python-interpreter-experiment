@@ -1,0 +1,6 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/, https://download.pytorch.org/whl/cu126
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+
+ERROR: Could not find a version that satisfies the requirement torch==2.14.1+cu126 (from versions: 2.7.0, 2.10.0)
+ERROR: No matching distribution found for torch==2.14.1+cu126
