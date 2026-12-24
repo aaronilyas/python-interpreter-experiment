@@ -8,6 +8,7 @@ The wording was written for the results generated on this machine.  After new
 runs, reread the prose: the numbers update, the sentences around them do not.
 """
 import json
+import re
 from pathlib import Path
 
 from common import axis_scores, load, ratio
@@ -155,8 +156,8 @@ def gate_rows():
         for k, v in g["libraries"].items():
             if v["status"] != "PASS":
                 rows.append([f"`{n}`", f"library: {k}", v["reason"]])
-    root = str(R.parent)
-    clean = lambda s: s.replace(root, "<root>").replace("~/" + "/".join(R.parent.parts[3:]), "<root>").replace("|", "\\|").replace("\n", " ")[:330]  # noqa: E731
+    # error texts contain the absolute path of the checkout they were recorded in
+    clean = lambda s: re.sub(r"(?:~|/)[^\s:()`']*?/(?=\.(?:envs|build|cache)/)", "<root>/", s).replace("|", "\\|").replace("\n", " ")[:330]  # noqa: E731
     return table(["Runtime", "Failed check", "Exact reason"], [[a, b, clean(c)] for a, b, c in rows if a != "`pypy-nojit`"])
 
 
