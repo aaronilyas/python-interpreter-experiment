@@ -1,0 +1,17 @@
+Collecting cryptography
+  Downloading cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Collecting cffi>=2.0.0 (from cryptography)
+  Downloading cffi-2.1.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography)
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Downloading cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 67.0 MB/s  0:00:00
+Downloading cffi-2.1.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: pycparser, cffi, cryptography
+
+Successfully installed cffi-2.1.1 cryptography-51.0.1 pycparser-3.12
+
+
+--- import probe ---
+VERSION 51.0.1 GIL_AFTER_IMPORT True

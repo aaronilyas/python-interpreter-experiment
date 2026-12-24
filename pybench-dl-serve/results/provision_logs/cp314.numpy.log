@@ -1,0 +1,10 @@
+Collecting numpy
+  Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 84.7 MB/s  0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+
+
+--- import probe ---
+VERSION 2.5.5 GIL_AFTER_IMPORT True

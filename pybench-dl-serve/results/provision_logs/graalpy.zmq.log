@@ -1,0 +1,12 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting pyzmq
+  Downloading pyzmq-27.1.0-graalpy313-graalpy253_313_native-manylinux_2_26_x86_64.whl (700 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 700.2/700.2 kB 3.7 MB/s  0:00:00
+Installing collected packages: pyzmq
+Successfully installed pyzmq-27.1.0
+
+
+--- import probe ---
+VERSION 27.1.0 GIL_AFTER_IMPORT True

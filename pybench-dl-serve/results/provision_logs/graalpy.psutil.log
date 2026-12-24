@@ -1,0 +1,6 @@
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Requirement already satisfied: psutil in ./.envs/graalpy/lib/python3.13/site-packages (7.2.2)
+
+
+--- import probe ---
+VERSION 7.2.2 GIL_AFTER_IMPORT True

@@ -1,0 +1,315 @@
+      warning: no previously-included files matching '*' found under directory 'vendor/libuv/docs'
+      warning: no previously-included files matching '*' found under directory 'vendor/libuv/img'
+      adding license file 'LICENSE-APACHE'
+      adding license file 'LICENSE-MIT'
+      writing manifest file 'uvloop.egg-info/SOURCES.txt'
+      ~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-build-env-8i_zsm3c/overlay/lib/pypy3.12/site-packages/setuptools/command/build_py.py:215: _Warning: Package 'uvloop.handles' is absent from the `packages` configuration.
+      !!
+      
+              ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'uvloop.handles' as an importable package[^1],
+              but it is absent from setuptools' `packages` configuration.
+      
+              This leads to an ambiguous overall configuration. If you want to distribute this
+              package, please make sure that 'uvloop.handles' is explicitly added
+              to the `packages` configuration field.
+      
+              Alternatively, you can also rely on setuptools' discovery methods
+              (for example by using `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+      
+              You can read more about "package discovery" on setuptools documentation page:
+      
+              - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+      
+              If you don't want 'uvloop.handles' to be distributed and are
+              already explicitly excluding 'uvloop.handles' via
+              `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or `include-package-data=False` in
+              combination with a more fine grained `package-data` configuration.
+      
+              You can read more about "package data files" on setuptools documentation page:
+      
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+      
+      
+              [^1]: For Python, any directory (with suitable naming) can be imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of package data
+                    directory, all directories are treated like packages.
+              ********************************************************************************
+      
+      !!
+        check.warn(importable)
+      ~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-build-env-8i_zsm3c/overlay/lib/pypy3.12/site-packages/setuptools/command/build_py.py:215: _Warning: Package 'uvloop.includes' is absent from the `packages` configuration.
+      !!
+      
+              ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'uvloop.includes' as an importable package[^1],
+              but it is absent from setuptools' `packages` configuration.
+      
+              This leads to an ambiguous overall configuration. If you want to distribute this
+              package, please make sure that 'uvloop.includes' is explicitly added
+              to the `packages` configuration field.
+      
+              Alternatively, you can also rely on setuptools' discovery methods
+              (for example by using `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+      
+              You can read more about "package discovery" on setuptools documentation page:
+      
+              - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+      
+              If you don't want 'uvloop.includes' to be distributed and are
+              already explicitly excluding 'uvloop.includes' via
+              `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or `include-package-data=False` in
+              combination with a more fine grained `package-data` configuration.
+      
+              You can read more about "package data files" on setuptools documentation page:
+      
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+      
+      
+              [^1]: For Python, any directory (with suitable naming) can be imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of package data
+                    directory, all directories are treated like packages.
+              ********************************************************************************
+      
+      !!
+        check.warn(importable)
+      copying uvloop/cbhandles.pxd -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/cbhandles.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/dns.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/errors.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/loop.pxd -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/loop.pyi -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/loop.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/lru.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/pseudosock.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/py.typed -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/request.pxd -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/request.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/server.pxd -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/server.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/sslproto.pxd -> build/lib.linux-x86_64-pypy312/uvloop
+      copying uvloop/sslproto.pyx -> build/lib.linux-x86_64-pypy312/uvloop
+      creating build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/async_.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/async_.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/basetransport.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/basetransport.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/check.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/check.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/fsevent.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/fsevent.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/handle.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/handle.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/idle.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/idle.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/pipe.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/pipe.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/poll.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/poll.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/process.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/process.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/stream.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/stream.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/streamserver.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/streamserver.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/tcp.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/tcp.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/timer.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/timer.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/udp.pxd -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      copying uvloop/handles/udp.pyx -> build/lib.linux-x86_64-pypy312/uvloop/handles
+      creating build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/__init__.py -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/consts.pxi -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/debug.pxd -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/flowcontrol.pxd -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/python.pxd -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/stdlib.pxi -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/system.pxd -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      copying uvloop/includes/uv.pxd -> build/lib.linux-x86_64-pypy312/uvloop/includes
+      running build_ext
+      checking for a BSD-compatible install... /usr/bin/install -c
+      checking whether build environment is sane... yes
+      checking for a race-free mkdir -p... /usr/bin/mkdir -p
+      checking for gawk... gawk
+      checking whether make sets $(MAKE)... yes
+      checking whether make supports nested variables... yes
+      checking whether to enable maintainer-specific portions of Makefiles... yes
+      checking build system type... x86_64-pc-linux-gnu
+      checking host system type... x86_64-pc-linux-gnu
+      checking for gcc... gcc
+      checking whether the C compiler works... yes
+      checking for C compiler default output file name... a.out
+      checking for suffix of executables...
+      checking whether we are cross compiling... no
+      checking for suffix of object files... o
+      checking whether the compiler supports GNU C... yes
+      checking whether gcc accepts -g... yes
+      checking for gcc option to enable C11 features... none needed
+      checking whether gcc understands -c and -o together... yes
+      checking whether make supports the include directive... yes (GNU style)
+      checking dependency style of gcc... gcc3
+      checking for gcc way to treat warnings as errors... -Werror
+      checking if gcc supports __attribute__(( visibility("default") ))... yes
+      checking if gcc supports -fvisibility=hidden flag... yes
+      checking if gcc supports -fno-strict-aliasing flag... yes
+      checking if gcc supports -fno-strict-aliasing flag... yes
+      checking if gcc supports -g flag... yes
+      checking if gcc supports -std=gnu11 flag... yes
+      checking if gcc supports -Wall flag... yes
+      checking if gcc supports -Wextra flag... yes
+      checking if gcc supports -Wno-long-long flag... yes
+      checking if gcc supports -Wno-unused-parameter flag... yes
+      checking if gcc supports -Wstrict-prototypes flag... yes
+      checking for ar... ar
+      checking the archiver (ar) interface... ar
+      checking how to print strings... printf
+      checking for a sed that does not truncate output... /usr/bin/sed
+      checking for grep that handles long lines and -e... /usr/bin/grep
+      checking for egrep... /usr/bin/grep -E
+      checking for fgrep... /usr/bin/grep -F
+      checking for ld used by gcc... /usr/bin/ld
+      checking if the linker (/usr/bin/ld) is GNU ld... yes
+      checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+      checking the name lister (/usr/bin/nm -B) interface... BSD nm
+      checking whether ln -s works... yes
+      checking the maximum length of command line arguments... 1572864
+      checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+      checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+      checking for /usr/bin/ld option to reload object files... -r
+      checking for objdump... objdump
+      checking how to recognize dependent libraries... pass_all
+      checking for dlltool... no
+      checking how to associate runtime and link libraries... printf %s\n
+      checking for archiver @FILE support... @
+      checking for strip... strip
+      checking for ranlib... ranlib
+      checking command to parse /usr/bin/nm -B output from gcc object... ok
+      checking for sysroot... no
+      checking for a working dd... /usr/bin/dd
+      checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+      checking for mt... no
+      checking if : is a manifest tool... no
+      checking for stdio.h... yes
+      checking for stdlib.h... yes
+      checking for string.h... yes
+      checking for inttypes.h... yes
+      checking for stdint.h... yes
+      checking for strings.h... yes
+      checking for sys/stat.h... yes
+      checking for sys/types.h... yes
+      checking for unistd.h... yes
+      checking for dlfcn.h... yes
+      checking for objdir... .libs
+      checking if gcc supports -fno-rtti -fno-exceptions... no
+      checking for gcc option to produce PIC... -fPIC -DPIC
+      checking if gcc PIC flag -fPIC -DPIC works... yes
+      checking if gcc static flag -static works... yes
+      checking if gcc supports -c -o file.o... yes
+      checking if gcc supports -c -o file.o... (cached) yes
+      checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+      checking whether -lc should be explicitly linked in... no
+      checking dynamic linker characteristics... GNU/Linux ld.so
+      checking how to hardcode library paths into programs... immediate
+      checking whether stripping libraries is possible... yes
+      checking if libtool supports shared libraries... yes
+      checking whether to build shared libraries... yes
+      checking whether to build static libraries... yes
+      checking whether make supports nested variables... (cached) yes
+      checking how to run the C preprocessor... gcc -E
+      checking whether gcc is Clang... no
+      checking whether pthreads work with -pthread... yes
+      checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+      checking whether more special flags are required for pthreads... no
+      checking for PTHREAD_PRIO_INHERIT... yes
+      checking for library containing dlopen... none required
+      checking for library containing kstat_lookup... no
+      checking for library containing gethostbyname... none required
+      checking for library containing perfstat_cpu... no
+      checking for library containing clock_gettime... none required
+      checking for library containing sendfile... none required
+      checking for library containing socket... none required
+      checking for special C compiler options needed for large files... no
+      checking for _FILE_OFFSET_BITS value needed for large files... no
+      checking for sys/ahafs_evProds.h... no
+      checking that generated files are newer than configure... done
+      configure: creating ./config.status
+      config.status: creating Makefile
+      config.status: creating libuv.pc
+      config.status: executing depfiles commands
+      config.status: executing libtool commands
+        CC       src/libuv_la-fs-poll.lo
+        CC       src/libuv_la-idna.lo
+        CC       src/libuv_la-inet.lo
+        CC       src/libuv_la-random.lo
+        CC       src/libuv_la-strscpy.lo
+        CC       src/libuv_la-thread-common.lo
+        CC       src/libuv_la-threadpool.lo
+        CC       src/libuv_la-timer.lo
+        CC       src/libuv_la-uv-data-getter-setters.lo
+        CC       src/libuv_la-uv-common.lo
+        CC       src/libuv_la-version.lo
+        CC       src/libuv_la-strtok.lo
+        CC       src/unix/libuv_la-async.lo
+        CC       src/unix/libuv_la-core.lo
+        CC       src/unix/libuv_la-dl.lo
+        CC       src/unix/libuv_la-fs.lo
+        CC       src/unix/libuv_la-getaddrinfo.lo
+        CC       src/unix/libuv_la-getnameinfo.lo
+        CC       src/unix/libuv_la-loop-watcher.lo
+        CC       src/unix/libuv_la-loop.lo
+        CC       src/unix/libuv_la-pipe.lo
+        CC       src/unix/libuv_la-poll.lo
+        CC       src/unix/libuv_la-process.lo
+        CC       src/unix/libuv_la-random-devurandom.lo
+        CC       src/unix/libuv_la-signal.lo
+        CC       src/unix/libuv_la-stream.lo
+        CC       src/unix/libuv_la-tcp.lo
+        CC       src/unix/libuv_la-thread.lo
+        CC       src/unix/libuv_la-tty.lo
+        CC       src/unix/libuv_la-udp.lo
+        CC       src/unix/libuv_la-linux.lo
+        CC       src/unix/libuv_la-procfs-exepath.lo
+        CC       src/unix/libuv_la-proctitle.lo
+        CC       src/unix/libuv_la-random-getrandom.lo
+        CC       src/unix/libuv_la-random-sysctl-linux.lo
+        CCLD     libuv.la
+      building 'uvloop.loop' extension
+      gcc -pthread -DNDEBUG -O2 -fPIC -I~/python-interpreter-experiment/pybench-dl-serve/.envs/pypy/include -I~/python-interpreter-experiment/pybench-dl-serve/.envs/base/pypy/include/pypy3.12 -I~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-y3crf4oa/uvloop_36853fa61c9743b7a504891e53921a61/vendor/libuv/include -c uvloop/loop.c -o build/temp.linux-x86_64-pypy312/uvloop/loop.o -O2
+      In file included from uvloop/loop.c:1294:
+      uvloop/includes/compat.h: In function ‘Context_CopyCurrent’:
+      uvloop/includes/compat.h:75:12: error: implicit declaration of function ‘PyContext_CopyCurrent’; did you mean ‘Context_CopyCurrent’? [-Wimplicit-function-declaration]
+         75 |     return PyContext_CopyCurrent();
+            |            ^~~~~~~~~~~~~~~~~~~~~
+            |            Context_CopyCurrent
+      uvloop/includes/compat.h:75:12: error: returning ‘int’ from a function with return type ‘PyObject *’ {aka ‘struct _object *’} makes pointer from integer without a cast [-Wint-conversion]
+         75 |     return PyContext_CopyCurrent();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~
+      uvloop/includes/compat.h: In function ‘Context_Enter’:
+      uvloop/includes/compat.h:79:12: error: implicit declaration of function ‘PyContext_Enter’; did you mean ‘Context_Enter’? [-Wimplicit-function-declaration]
+         79 |     return PyContext_Enter(ctx);
+            |            ^~~~~~~~~~~~~~~
+            |            Context_Enter
+      uvloop/includes/compat.h: In function ‘Context_Exit’:
+      uvloop/includes/compat.h:83:12: error: implicit declaration of function ‘PyContext_Exit’; did you mean ‘Context_Exit’? [-Wimplicit-function-declaration]
+         83 |     return PyContext_Exit(ctx);
+            |            ^~~~~~~~~~~~~~
+            |            Context_Exit
+      error: Command '['gcc', '-pthread', '-DNDEBUG', '-O2', '-fPIC', '-I~/python-interpreter-experiment/pybench-dl-serve/.envs/pypy/include', '-I~/python-interpreter-experiment/pybench-dl-serve/.envs/base/pypy/include/pypy3.12', '-I~/python-interpreter-experiment/pybench-dl-serve/.envs/tmp/pip-install-y3crf4oa/uvloop_36853fa61c9743b7a504891e53921a61/vendor/libuv/include', '-c', 'uvloop/loop.c', '-o', 'build/temp.linux-x86_64-pypy312/uvloop/loop.o', '-O2']' returned non-zero exit status 1.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for uvloop
+ERROR: Failed to build installable wheels for some pyproject.toml based projects (uvloop)

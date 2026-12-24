@@ -1,0 +1,129 @@
+Collecting msgspec
+  Downloading msgspec-0.23.0.tar.gz (378 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: msgspec
+  Building wheel for msgspec (pyproject.toml): started
+  Building wheel for msgspec (pyproject.toml): finished with status 'error'
+Failed to build msgspec
+
+  error: subprocess-exited-with-error
+  
+  × Building wheel for msgspec (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [106 lines of output]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/__init__.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/_json_schema.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/_typing_utils.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/_utils.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/_version.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/inspect.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/json.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/msgpack.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/structs.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/toml.py -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/yaml.py -> build/lib.linux-x86_64-pypy312/msgspec
+      running egg_info
+      writing src/msgspec.egg-info/PKG-INFO
+      writing dependency_links to src/msgspec.egg-info/dependency_links.txt
+      writing requirements to src/msgspec.egg-info/requires.txt
+      writing top-level names to src/msgspec.egg-info/top_level.txt
+      reading manifest file 'src/msgspec.egg-info/SOURCES.txt'
+      reading manifest template 'MANIFEST.in'
+      no previously-included directories found matching '.devcontainer'
+      no previously-included directories found matching '.github'
+      no previously-included directories found matching 'benchmarks'
+      no previously-included directories found matching 'docs'
+      no previously-included directories found matching 'examples'
+      no previously-included directories found matching 'scripts'
+      warning: no previously-included files found matching 'lychee.toml'
+      adding license file 'LICENSE'
+      writing manifest file 'src/msgspec.egg-info/SOURCES.txt'
+      copying src/msgspec/__init__.pyi -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/_typing_utils.pyi -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/json.pyi -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/msgpack.pyi -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/py.typed -> build/lib.linux-x86_64-pypy312/msgspec
+      copying src/msgspec/structs.pyi -> build/lib.linux-x86_64-pypy312/msgspec
+      running build_ext
+      building 'msgspec._core' extension
+      gcc -pthread -DNDEBUG -O2 -fPIC -I~/python-interpreter-experiment/pybench-dl-serve/.envs/pypy/include -I~/python-interpreter-experiment/pybench-dl-serve/.envs/base/pypy/include/pypy3.12 -c src/msgspec/_core.c -o build/temp.linux-x86_64-pypy312/src/msgspec/_core.o -g0
+      src/msgspec/_core.c: In function ‘fast_long_extract_parts’:
+      src/msgspec/_core.c:275:22: error: ‘PyLongObject’ has no member named ‘long_value’
+        275 |     int sign = 1 - (v->long_value.lv_tag & _PyLong_SIGN_MASK);
+            |                      ^~
+      src/msgspec/_core.c:275:44: error: ‘_PyLong_SIGN_MASK’ undeclared (first use in this function)
+        275 |     int sign = 1 - (v->long_value.lv_tag & _PyLong_SIGN_MASK);
+            |                                            ^~~~~~~~~~~~~~~~~
+      src/msgspec/_core.c:275:44: note: each undeclared identifier is reported only once for each function it appears in
+      src/msgspec/_core.c:278:9: error: implicit declaration of function ‘_PyLong_IsCompact’ [-Wimplicit-function-declaration]
+        278 |     if (_PyLong_IsCompact(v)) {
+            |         ^~~~~~~~~~~~~~~~~
+      src/msgspec/_core.c:279:14: error: ‘PyLongObject’ has no member named ‘long_value’
+        279 |         x = v->long_value.ob_digit[0];
+            |              ^~
+      src/msgspec/_core.c:282:25: error: ‘PyLongObject’ has no member named ‘long_value’
+        282 |         Py_ssize_t i = v->long_value.lv_tag >> _PyLong_NON_SIZE_BITS;
+            |                         ^~
+      src/msgspec/_core.c:282:48: error: ‘_PyLong_NON_SIZE_BITS’ undeclared (first use in this function)
+        282 |         Py_ssize_t i = v->long_value.lv_tag >> _PyLong_NON_SIZE_BITS;
+            |                                                ^~~~~~~~~~~~~~~~~~~~~
+      src/msgspec/_core.c:285:23: error: ‘PyLong_SHIFT’ undeclared (first use in this function)
+        285 |             x = (x << PyLong_SHIFT) + v->long_value.ob_digit[i];
+            |                       ^~~~~~~~~~~~
+      src/msgspec/_core.c:285:40: error: ‘PyLongObject’ has no member named ‘long_value’
+        285 |             x = (x << PyLong_SHIFT) + v->long_value.ob_digit[i];
+            |                                        ^~
+      src/msgspec/_core.c: In function ‘dataclass_iter_next’:
+      src/msgspec/_core.c:9685:19: error: implicit declaration of function ‘_PyDict_GetItem_KnownHash’ [-Wimplicit-function-declaration]
+       9685 |             val = _PyDict_GetItem_KnownHash(iter->dict, name, hash);
+            |                   ^~~~~~~~~~~~~~~~~~~~~~~~~
+      src/msgspec/_core.c:9685:17: error: assignment to ‘PyObject *’ {aka ‘struct _object *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+       9685 |             val = _PyDict_GetItem_KnownHash(iter->dict, name, hash);
+            |                 ^
+      src/msgspec/_core.c: In function ‘json_encode_list’:
+      src/msgspec/_core.c:14615:58: error: ‘PyListObject’ has no member named ‘ob_item’
+      14615 |         self, PyList_GET_SIZE(obj), ((PyListObject *)obj)->ob_item
+            |                                                          ^~
+      In file included from src/msgspec/_core.c:13:
+      src/msgspec/_core.c: In function ‘mpack_decode_list’:
+      src/msgspec/_core.c:175:46: error: ‘PyListObject’ has no member named ‘allocated’
+        175 | #define LIST_CAPACITY(x) (((PyListObject *)x)->allocated)
+            |                                              ^~
+      src/msgspec/common.h:5:45: note: in definition of macro ‘MS_LIKELY’
+          5 | #define MS_LIKELY(pred) __builtin_expect(!!(pred), 1)
+            |                                             ^~~~
+      src/msgspec/_core.c:16112:24: note: in expansion of macro ‘LIST_CAPACITY’
+      16112 |         if (MS_LIKELY((LIST_CAPACITY(res) > Py_SIZE(res)))) {
+            |                        ^~~~~~~~~~~~~
+      src/msgspec/_core.c: In function ‘json_decode_list’:
+      src/msgspec/_core.c:175:46: error: ‘PyListObject’ has no member named ‘allocated’
+        175 | #define LIST_CAPACITY(x) (((PyListObject *)x)->allocated)
+            |                                              ^~
+      src/msgspec/common.h:5:45: note: in definition of macro ‘MS_LIKELY’
+          5 | #define MS_LIKELY(pred) __builtin_expect(!!(pred), 1)
+            |                                             ^~~~
+      src/msgspec/_core.c:18395:24: note: in expansion of macro ‘LIST_CAPACITY’
+      18395 |         if (MS_LIKELY((LIST_CAPACITY(out) > Py_SIZE(out)))) {
+            |                        ^~~~~~~~~~~~~
+      src/msgspec/_core.c: In function ‘convert’:
+      src/msgspec/_core.c:178:45: error: ‘PyListObject’ has no member named ‘ob_item’
+        178 | #define LIST_ITEMS(x) (((PyListObject *)(x))->ob_item)
+            |                                             ^~
+      src/msgspec/_core.c:22891:34: note: in expansion of macro ‘LIST_ITEMS’
+      22891 |         return convert_seq(self, LIST_ITEMS(obj), PyList_GET_SIZE(obj), type, path);
+            |                                  ^~~~~~~~~~
+      error: Command '['gcc', '-pthread', '-DNDEBUG', '-O2', '-fPIC', '-I~/python-interpreter-experiment/pybench-dl-serve/.envs/pypy/include', '-I~/python-interpreter-experiment/pybench-dl-serve/.envs/base/pypy/include/pypy3.12', '-c', 'src/msgspec/_core.c', '-o', 'build/temp.linux-x86_64-pypy312/src/msgspec/_core.o', '-g0']' returned non-zero exit status 1.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for msgspec
+ERROR: Failed to build installable wheels for some pyproject.toml based projects (msgspec)

@@ -1,0 +1,9 @@
+Collecting msgpack
+  Downloading msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Downloading msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (470 kB)
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+
+
+--- import probe ---
+VERSION 1.2.4 GIL_AFTER_IMPORT False

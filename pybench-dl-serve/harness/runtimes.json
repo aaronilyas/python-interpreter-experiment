@@ -1,0 +1,14 @@
+{
+ "_comment": "Named runtime configurations. `python` is relative to the repo unless absolute. family = distinct engine, used to avoid over-counting CPython variants in the orthogonality audit.",
+ "cp315":          {"python": ".envs/cp315/bin/python", "family": "cpython-gil", "label": "CPython 3.15.3 (GIL)"},
+ "cp315-jit":      {"python": ".envs/cp315/bin/python", "family": "cpython-gil", "label": "CPython 3.15.3 + experimental JIT", "env": {"PYTHON_JIT": "1"}},
+ "cp315-lazy":     {"python": ".envs/cp315/bin/python", "family": "cpython-gil", "label": "CPython 3.15.3 -X lazy_imports=all", "args": ["-X", "lazy_imports=all"]},
+ "cp315-nogc":     {"python": ".envs/cp315/bin/python", "family": "cpython-gil", "label": "CPython 3.15.3, cycle GC disabled", "prelude": "import gc; gc.disable()"},
+ "cp315-mimalloc": {"python": ".envs/cp315/bin/python", "family": "cpython-gil", "label": "CPython 3.15.3, PYTHONMALLOC=mimalloc", "env": {"PYTHONMALLOC": "mimalloc"}},
+ "cp314":          {"python": ".envs/cp314/bin/python", "family": "cpython-gil", "label": "CPython 3.14.11 (GIL)"},
+ "cp315t":         {"python": ".envs/cp315t/bin/python", "family": "cpython-ft", "label": "CPython 3.15.3t (free-threaded)"},
+ "cp315t-gil":     {"python": ".envs/cp315t/bin/python", "family": "cpython-ft", "label": "CPython 3.15.3t, -X gil=1", "args": ["-X", "gil=1"]},
+ "pypy":           {"python": ".envs/pypy/bin/python", "family": "pypy", "label": "PyPy 8.1.1 (3.12)"},
+ "pypy-nojit":     {"python": ".envs/pypy/bin/python", "family": "pypy", "label": "PyPy 8.1.1 --jit off", "args": ["--jit", "off"]},
+ "graalpy":        {"python": ".envs/graalpy/bin/python", "family": "graalpy", "label": "GraalPy 25.6.5 (3.13, Oracle GraalVM)"}
+}

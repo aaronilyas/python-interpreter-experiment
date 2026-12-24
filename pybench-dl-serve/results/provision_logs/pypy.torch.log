@@ -1,0 +1,4 @@
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu126
+
+ERROR: Could not find a version that satisfies the requirement torch==2.14.1+cu126 (from versions: none)
+ERROR: No matching distribution found for torch==2.14.1+cu126

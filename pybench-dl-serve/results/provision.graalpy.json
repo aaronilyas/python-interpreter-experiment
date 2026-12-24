@@ -1,0 +1,92 @@
+{
+ "graalpy": {
+  "url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-linux-amd64.tar.gz",
+  "sha256": "c8f10df34606a4c0b19b75ad2e2ff9c75b2215b372bc21b36763b89d3adf5568",
+  "libs": {
+   "numpy": {
+    "status": "OK",
+    "version": "2.4.4",
+    "gil_after_import": true,
+    "artifact": "numpy-2.4.4-graalpy313-graalpy253_313_native-manylinux_2_27_x86_64.whl",
+    "install_s": 18.6
+   },
+   "pydantic": {
+    "status": "OK",
+    "version": "2.14.4",
+    "gil_after_import": true,
+    "artifact": "pydantic-2.14.4-py3-none-any.whl",
+    "install_s": 22.9
+   },
+   "msgspec": {
+    "status": "UNSUPPORTED",
+    "stage": "import",
+    "reason": "AttributeError: module 'abc' has no attribute '_abc_init'",
+    "artifact": null,
+    "install_s": 2.7
+   },
+   "aiohttp": {
+    "status": "OK",
+    "version": "3.14.5",
+    "gil_after_import": true,
+    "artifact": null,
+    "install_s": 12.0
+   },
+   "httpx": {
+    "status": "OK",
+    "version": "0.29.0",
+    "gil_after_import": true,
+    "artifact": null,
+    "install_s": 4.8
+   },
+   "uvicorn": {
+    "status": "OK",
+    "version": "0.58.0",
+    "gil_after_import": true,
+    "artifact": "uvicorn-0.58.0-py3-none-any.whl",
+    "install_s": 4.2
+   },
+   "zmq": {
+    "status": "OK",
+    "version": "27.1.0",
+    "gil_after_import": true,
+    "artifact": "pyzmq-27.1.0-graalpy313-graalpy253_313_native-manylinux_2_26_x86_64.whl",
+    "install_s": 5.6
+   },
+   "msgpack": {
+    "status": "OK",
+    "version": "1.2.4",
+    "gil_after_import": true,
+    "artifact": "msgpack-1.2.4-py3-none-any.whl",
+    "install_s": 12.2
+   },
+   "uvloop": {
+    "status": "OK",
+    "version": "0.22.1",
+    "gil_after_import": true,
+    "artifact": "uvloop-0.22.1-graalpy313-graalpy253_313_native-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "install_s": 5.0
+   },
+   "psutil": {
+    "status": "OK",
+    "version": "7.2.2",
+    "gil_after_import": true,
+    "artifact": null,
+    "install_s": 2.7
+   },
+   "cryptography": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "error: failed to run custom build command for `cryptography-cffi v0.51.1 (<root>/.envs/tmp/pip-install-fx1afutx/cryptography_33e7b370712c4aa89b4b3b9676314348/src/rust/cryptography-cffi)`",
+    "artifact": "cryptography-51.0.1.tar.gz",
+    "install_s": 23.5
+   },
+   "torch": {
+    "status": "UNSUPPORTED",
+    "stage": "install",
+    "reason": "ERROR: No matching distribution found for torch==2.14.1+cu126",
+    "artifact": null,
+    "install_s": 5.8
+   }
+  }
+ }
+}
